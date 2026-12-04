@@ -9,6 +9,7 @@ authors and stay under the license of the project they come from. To have one re
 | `917Dhj__DeepPaperNote.jpg` | [917Dhj/DeepPaperNote](https://github.com/917Dhj/DeepPaperNote) | MIT | [source](https://raw.githubusercontent.com/917Dhj/DeepPaperNote/HEAD/assets/hero-deep-reading-workshop.png) |
 | `alex09x__kyb.jpg` | [alex09x/kyb](https://github.com/alex09x/kyb) | MIT | [source](https://raw.githubusercontent.com/alex09x/kyb/HEAD/docs/assets/kyb-architecture.png) |
 | `alpha03123__vsummary.gif` | [alpha03123/vsummary](https://github.com/alpha03123/vsummary) | Apache-2.0 | [source](https://raw.githubusercontent.com/alpha03123/vsummary/HEAD/assets/showcase-mcp-recording-summary.gif) |
+| `AndersonBY__open-livex-wiki.jpg` | [AndersonBY/open-livex-wiki](https://github.com/AndersonBY/open-livex-wiki) | MIT | [source](https://raw.githubusercontent.com/AndersonBY/open-livex-wiki/HEAD/docs/media/olw-demo-en.webp) |
 | `bibinprathap__VeritasGraph.gif` | [bibinprathap/VeritasGraph](https://github.com/bibinprathap/VeritasGraph) | MIT | [source](https://raw.githubusercontent.com/bibinprathap/VeritasGraph/restored-main/demos/policy-compliance/demo.gif) |
 | `Cashara-io__cupel.jpg` | [Cashara-io/cupel](https://github.com/Cashara-io/cupel) | MIT | [source](https://raw.githubusercontent.com/Cashara-io/cupel/HEAD/docs/images/eunomia-launch-film-poster.jpg) |
 | `ckryptickunal__OpenWiki.jpg` | [ckryptickunal/OpenWiki](https://github.com/ckryptickunal/OpenWiki) | MIT | [source](https://raw.githubusercontent.com/ckryptickunal/OpenWiki/HEAD/site/img/launch-poster.jpg) |
