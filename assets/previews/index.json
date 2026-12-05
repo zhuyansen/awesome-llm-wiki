@@ -89,6 +89,16 @@
   "file": "alpha03123__vsummary.gif",
   "still": "alpha03123__vsummary.jpg"
  },
+ "appleweiping/VeriWiki": {
+  "repo": "appleweiping/VeriWiki",
+  "url": "https://raw.githubusercontent.com/appleweiping/VeriWiki/HEAD/assets/veriwiki-framework.png",
+  "alt": "VeriWiki Framework Architecture",
+  "score": -0.75,
+  "type": "image/png",
+  "bytes": 1138110,
+  "file": "appleweiping__VeriWiki.jpg",
+  "still": "appleweiping__VeriWiki.jpg"
+ },
  "bibinprathap/VeritasGraph": {
   "repo": "bibinprathap/VeritasGraph",
   "url": "https://raw.githubusercontent.com/bibinprathap/VeritasGraph/restored-main/demos/policy-compliance/demo.gif",
