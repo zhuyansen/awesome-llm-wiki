@@ -89,15 +89,15 @@
   "file": "alpha03123__vsummary.gif",
   "still": "alpha03123__vsummary.jpg"
  },
- "appleweiping/VeriWiki": {
-  "repo": "appleweiping/VeriWiki",
-  "url": "https://raw.githubusercontent.com/appleweiping/VeriWiki/HEAD/assets/veriwiki-framework.png",
-  "alt": "VeriWiki Framework Architecture",
-  "score": -0.75,
-  "type": "image/png",
-  "bytes": 1138110,
-  "file": "appleweiping__VeriWiki.jpg",
-  "still": "appleweiping__VeriWiki.jpg"
+ "appleweiping/Aletheia": {
+  "repo": "appleweiping/Aletheia",
+  "url": "https://raw.githubusercontent.com/appleweiping/Aletheia/HEAD/assets/aletheia-studio-demo.gif",
+  "alt": "Aletheia Compiler Studio Interactive Demo",
+  "score": 4.65,
+  "type": "image/gif",
+  "bytes": 2551559,
+  "file": "appleweiping__Aletheia.gif",
+  "still": "appleweiping__Aletheia.jpg"
  },
  "bibinprathap/VeritasGraph": {
   "repo": "bibinprathap/VeritasGraph",
