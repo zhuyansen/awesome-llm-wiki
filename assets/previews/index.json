@@ -1,4 +1,14 @@
 {
+ "085410/loreferry": {
+  "repo": "085410/loreferry",
+  "url": "https://raw.githubusercontent.com/085410/loreferry/HEAD/docs/assets/screenshots/06-pdf-ocr.png",
+  "alt": "OCR output",
+  "score": 1.45,
+  "type": "image/png",
+  "bytes": 145908,
+  "file": "085410__loreferry.jpg",
+  "still": "085410__loreferry.jpg"
+ },
  "917Dhj/DeepPaperNote": {
   "repo": "917Dhj/DeepPaperNote",
   "url": "https://raw.githubusercontent.com/917Dhj/DeepPaperNote/HEAD/assets/hero-deep-reading-workshop.png",

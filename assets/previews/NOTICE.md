@@ -6,6 +6,7 @@ authors and stay under the license of the project they come from. To have one re
 
 | File | Project | License | Original |
 |---|---|---|---|
+| `085410__loreferry.jpg` | [085410/loreferry](https://github.com/085410/loreferry) | Apache-2.0 | [source](https://raw.githubusercontent.com/085410/loreferry/HEAD/docs/assets/screenshots/06-pdf-ocr.png) |
 | `917Dhj__DeepPaperNote.jpg` | [917Dhj/DeepPaperNote](https://github.com/917Dhj/DeepPaperNote) | MIT | [source](https://raw.githubusercontent.com/917Dhj/DeepPaperNote/HEAD/assets/hero-deep-reading-workshop.png) |
 | `alex09x__kyb.jpg` | [alex09x/kyb](https://github.com/alex09x/kyb) | MIT | [source](https://raw.githubusercontent.com/alex09x/kyb/HEAD/docs/assets/kyb-architecture.png) |
 | `alpha03123__vsummary.gif` | [alpha03123/vsummary](https://github.com/alpha03123/vsummary) | Apache-2.0 | [source](https://raw.githubusercontent.com/alpha03123/vsummary/HEAD/assets/showcase-mcp-recording-summary.gif) |
