@@ -39,6 +39,16 @@
   "file": "Cashara-io__cupel.jpg",
   "still": "Cashara-io__cupel.jpg"
  },
+ "Endgame-Labs/cerebro": {
+  "repo": "Endgame-Labs/cerebro",
+  "url": "https://raw.githubusercontent.com/Endgame-Labs/cerebro/main/docs/art/cerebro.light.gif",
+  "alt": "An encyclopedia lying open at a drawing of a brain that spans both pages, its pa",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 285664,
+  "file": "Endgame-Labs__cerebro.gif",
+  "still": "Endgame-Labs__cerebro.jpg"
+ },
  "HagaiHen/podcast-wiki": {
   "repo": "HagaiHen/podcast-wiki",
   "url": "https://raw.githubusercontent.com/HagaiHen/podcast-wiki/HEAD/promo/preview.gif",

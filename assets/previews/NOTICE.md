@@ -15,6 +15,7 @@ authors and stay under the license of the project they come from. To have one re
 | `bibinprathap__VeritasGraph.gif` | [bibinprathap/VeritasGraph](https://github.com/bibinprathap/VeritasGraph) | MIT | [source](https://raw.githubusercontent.com/bibinprathap/VeritasGraph/restored-main/demos/policy-compliance/demo.gif) |
 | `Cashara-io__cupel.jpg` | [Cashara-io/cupel](https://github.com/Cashara-io/cupel) | MIT | [source](https://raw.githubusercontent.com/Cashara-io/cupel/HEAD/docs/images/eunomia-launch-film-poster.jpg) |
 | `ckryptickunal__OpenWiki.jpg` | [ckryptickunal/OpenWiki](https://github.com/ckryptickunal/OpenWiki) | MIT | [source](https://raw.githubusercontent.com/ckryptickunal/OpenWiki/HEAD/site/img/launch-poster.jpg) |
+| `Endgame-Labs__cerebro.gif` | [Endgame-Labs/cerebro](https://github.com/Endgame-Labs/cerebro) | MIT | [source](https://raw.githubusercontent.com/Endgame-Labs/cerebro/main/docs/art/cerebro.light.gif) |
 | `evergreen-it-dev__folio.jpg` | [evergreen-it-dev/folio](https://github.com/evergreen-it-dev/folio) | MIT | [source](https://raw.githubusercontent.com/evergreen-it-dev/folio/HEAD/docs/images/pdf.png) |
 | `gogoymh__auto-ontology-mcp.gif` | [gogoymh/auto-ontology-mcp](https://github.com/gogoymh/auto-ontology-mcp) | Apache-2.0 | [source](https://raw.githubusercontent.com/gogoymh/auto-ontology-mcp/HEAD/docs/assets/star.gif) |
 | `HagaiHen__podcast-wiki.gif` | [HagaiHen/podcast-wiki](https://github.com/HagaiHen/podcast-wiki) | MIT | [source](https://raw.githubusercontent.com/HagaiHen/podcast-wiki/HEAD/promo/preview.gif) |
