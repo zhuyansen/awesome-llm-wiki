@@ -17,6 +17,7 @@ authors and stay under the license of the project they come from. To have one re
 | `ckryptickunal__OpenWiki.jpg` | [ckryptickunal/OpenWiki](https://github.com/ckryptickunal/OpenWiki) | MIT | [source](https://raw.githubusercontent.com/ckryptickunal/OpenWiki/HEAD/site/img/launch-poster.jpg) |
 | `Endgame-Labs__cerebro.gif` | [Endgame-Labs/cerebro](https://github.com/Endgame-Labs/cerebro) | MIT | [source](https://raw.githubusercontent.com/Endgame-Labs/cerebro/main/docs/art/cerebro.light.gif) |
 | `evergreen-it-dev__folio.jpg` | [evergreen-it-dev/folio](https://github.com/evergreen-it-dev/folio) | MIT | [source](https://raw.githubusercontent.com/evergreen-it-dev/folio/HEAD/docs/images/pdf.png) |
+| `fynnfluegge__rocketnotes.jpg` | [fynnfluegge/rocketnotes](https://github.com/fynnfluegge/rocketnotes) | Apache-2.0 | [source](https://github.com/user-attachments/assets/82041555-ba66-400e-a899-8f9c1bc70bcf) |
 | `gogoymh__auto-ontology-mcp.gif` | [gogoymh/auto-ontology-mcp](https://github.com/gogoymh/auto-ontology-mcp) | Apache-2.0 | [source](https://raw.githubusercontent.com/gogoymh/auto-ontology-mcp/HEAD/docs/assets/star.gif) |
 | `HagaiHen__podcast-wiki.gif` | [HagaiHen/podcast-wiki](https://github.com/HagaiHen/podcast-wiki) | MIT | [source](https://raw.githubusercontent.com/HagaiHen/podcast-wiki/HEAD/promo/preview.gif) |
 | `hoangsonww__RAG-LangChain-AI-System.jpg` | [hoangsonww/RAG-LangChain-AI-System](https://github.com/hoangsonww/RAG-LangChain-AI-System) | MIT | [source](https://raw.githubusercontent.com/hoangsonww/RAG-LangChain-AI-System/HEAD/resources/RAG_System_Diagram.JPG) |
@@ -32,3 +33,4 @@ authors and stay under the license of the project they come from. To have one re
 | `THUboran__china-law-mcp.jpg` | [THUboran/china-law-mcp](https://github.com/THUboran/china-law-mcp) | MIT | [source](https://raw.githubusercontent.com/THUboran/china-law-mcp/HEAD/docs/demo.png) |
 | `wenlan-app__wenlan.jpg` | [wenlan-app/wenlan](https://github.com/wenlan-app/wenlan) | Apache-2.0 | [source](https://raw.githubusercontent.com/wenlan-app/wenlan/HEAD/docs/assets/wenlan-knowledge-network.png) |
 | `xerj-org__xerj.jpg` | [xerj-org/xerj](https://github.com/xerj-org/xerj) | Apache-2.0 | [source](https://raw.githubusercontent.com/xerj-org/xerj/HEAD/docs/media/demo-poster.png) |
+| `XinYao-Labs__personal-os-wiki.gif` | [XinYao-Labs/personal-os-wiki](https://github.com/XinYao-Labs/personal-os-wiki) | MIT | [source](https://raw.githubusercontent.com/XinYao-Labs/personal-os-wiki/HEAD/docs/assets/demo/personal-os-wiki-readme-demo.en.gif) |

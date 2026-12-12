@@ -89,6 +89,16 @@
   "file": "THUboran__china-law-mcp.jpg",
   "still": "THUboran__china-law-mcp.jpg"
  },
+ "XinYao-Labs/personal-os-wiki": {
+  "repo": "XinYao-Labs/personal-os-wiki",
+  "url": "https://raw.githubusercontent.com/XinYao-Labs/personal-os-wiki/HEAD/docs/assets/demo/personal-os-wiki-readme-demo.en.gif",
+  "alt": "Demo: Web capture becomes Personal Wiki knowledge, a Personal OS task, and a Tel",
+  "score": 3.6,
+  "type": "image/gif",
+  "bytes": 760490,
+  "file": "XinYao-Labs__personal-os-wiki.gif",
+  "still": "XinYao-Labs__personal-os-wiki.jpg"
+ },
  "alex09x/kyb": {
   "repo": "alex09x/kyb",
   "url": "https://raw.githubusercontent.com/alex09x/kyb/HEAD/docs/assets/kyb-architecture.png",
@@ -148,6 +158,16 @@
   "bytes": 435832,
   "file": "evergreen-it-dev__folio.jpg",
   "still": "evergreen-it-dev__folio.jpg"
+ },
+ "fynnfluegge/rocketnotes": {
+  "repo": "fynnfluegge/rocketnotes",
+  "url": "https://github.com/user-attachments/assets/82041555-ba66-400e-a899-8f9c1bc70bcf",
+  "alt": "",
+  "score": 0.0,
+  "type": "image/png",
+  "bytes": 71388,
+  "file": "fynnfluegge__rocketnotes.jpg",
+  "still": "fynnfluegge__rocketnotes.jpg"
  },
  "gogoymh/auto-ontology-mcp": {
   "repo": "gogoymh/auto-ontology-mcp",
