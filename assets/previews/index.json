@@ -59,6 +59,16 @@
   "file": "HagaiHen__podcast-wiki.gif",
   "still": "HagaiHen__podcast-wiki.jpg"
  },
+ "JinghaoZhao/podlocal": {
+  "repo": "JinghaoZhao/podlocal",
+  "url": "https://raw.githubusercontent.com/JinghaoZhao/podlocal/HEAD/assets/social-preview.png",
+  "alt": "PodLocal — Open-Source AI-Native Local Podcast Client & Knowledge Base",
+  "score": 2.0,
+  "type": "image/png",
+  "bytes": 512234,
+  "file": "JinghaoZhao__podlocal.jpg",
+  "still": "JinghaoZhao__podlocal.jpg"
+ },
  "Marker-Inc-Korea/AutoRAG": {
   "repo": "Marker-Inc-Korea/AutoRAG",
   "url": "https://raw.githubusercontent.com/Marker-Inc-Korea/AutoRAG/HEAD/assets/autorag-agent-social-preview.png",
