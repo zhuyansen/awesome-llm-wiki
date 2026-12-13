@@ -209,16 +209,6 @@
   "file": "ismailperim__briefd.gif",
   "still": "ismailperim__briefd.jpg"
  },
- "kiycoh/silica-core": {
-  "repo": "kiycoh/silica-core",
-  "url": "https://raw.githubusercontent.com/kiycoh/silica-core/main/assets/quickstart.gif",
-  "alt": "the quickstart recorded end to end: uv tool install, silica-core init reporting ",
-  "score": 0.35,
-  "type": "image/gif",
-  "bytes": 1511071,
-  "file": "kiycoh__silica-core.gif",
-  "still": "kiycoh__silica-core.jpg"
- },
  "lemoncloud-io/doki": {
   "repo": "lemoncloud-io/doki",
   "url": "https://raw.githubusercontent.com/lemoncloud-io/doki/HEAD/docs/assets/viewer-read-light.webp",
