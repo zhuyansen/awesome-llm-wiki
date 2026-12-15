@@ -89,6 +89,16 @@
   "file": "MrDoe__OpenCodeRAG.jpg",
   "still": "MrDoe__OpenCodeRAG.jpg"
  },
+ "StanislavV01/pdfctx": {
+  "repo": "StanislavV01/pdfctx",
+  "url": "https://raw.githubusercontent.com/StanislavV01/pdfctx/main/docs/demo.png",
+  "alt": "pdfctx web demo: a search over 3M's 2018 10-K. The table row with 2018 capex ($1",
+  "score": 1.65,
+  "type": "image/png",
+  "bytes": 359048,
+  "file": "StanislavV01__pdfctx.jpg",
+  "still": "StanislavV01__pdfctx.jpg"
+ },
  "THUboran/china-law-mcp": {
   "repo": "THUboran/china-law-mcp",
   "url": "https://raw.githubusercontent.com/THUboran/china-law-mcp/HEAD/docs/demo.png",
