@@ -249,6 +249,16 @@
   "file": "mlimarenko__IronRAG.gif",
   "still": "mlimarenko__IronRAG.jpg"
  },
+ "n4wmachine/creator-distill": {
+  "repo": "n4wmachine/creator-distill",
+  "url": "https://raw.githubusercontent.com/n4wmachine/creator-distill/HEAD/docs/overview.png",
+  "alt": "creator-distill overview",
+  "score": -2.5,
+  "type": "image/png",
+  "bytes": 1934856,
+  "file": "n4wmachine__creator-distill.jpg",
+  "still": "n4wmachine__creator-distill.jpg"
+ },
  "scub-france/docling-Studio": {
   "repo": "scub-france/docling-Studio",
   "url": "https://raw.githubusercontent.com/scub-france/docling-Studio/HEAD/docs/screenshots/mcp-demo.gif",
