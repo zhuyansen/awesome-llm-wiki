@@ -9,6 +9,7 @@ authors and stay under the license of the project they come from. To have one re
 | `085410__loreferry.jpg` | [085410/loreferry](https://github.com/085410/loreferry) | Apache-2.0 | [source](https://raw.githubusercontent.com/085410/loreferry/HEAD/docs/assets/screenshots/06-pdf-ocr.png) |
 | `917Dhj__DeepPaperNote.jpg` | [917Dhj/DeepPaperNote](https://github.com/917Dhj/DeepPaperNote) | MIT | [source](https://raw.githubusercontent.com/917Dhj/DeepPaperNote/HEAD/assets/hero-deep-reading-workshop.png) |
 | `alex09x__kyb.jpg` | [alex09x/kyb](https://github.com/alex09x/kyb) | MIT | [source](https://raw.githubusercontent.com/alex09x/kyb/HEAD/docs/assets/kyb-architecture.png) |
+| `aliasunder__vault-cortex.gif` | [aliasunder/vault-cortex](https://github.com/aliasunder/vault-cortex) | MIT | [source](https://raw.githubusercontent.com/aliasunder/vault-cortex/HEAD/assets/demo-remember.gif) |
 | `alpha03123__vsummary.gif` | [alpha03123/vsummary](https://github.com/alpha03123/vsummary) | Apache-2.0 | [source](https://raw.githubusercontent.com/alpha03123/vsummary/HEAD/assets/showcase-mcp-recording-summary.gif) |
 | `AndersonBY__open-livex-wiki.jpg` | [AndersonBY/open-livex-wiki](https://github.com/AndersonBY/open-livex-wiki) | MIT | [source](https://raw.githubusercontent.com/AndersonBY/open-livex-wiki/HEAD/docs/media/olw-demo-en.webp) |
 | `appleweiping__Aletheia.gif` | [appleweiping/Aletheia](https://github.com/appleweiping/Aletheia) | MIT | [source](https://raw.githubusercontent.com/appleweiping/Aletheia/HEAD/assets/aletheia-studio-demo.gif) |
@@ -24,6 +25,7 @@ authors and stay under the license of the project they come from. To have one re
 | `ismailperim__briefd.gif` | [ismailperim/briefd](https://github.com/ismailperim/briefd) | Apache-2.0 | [source](https://raw.githubusercontent.com/ismailperim/briefd/HEAD/docs/assets/briefd-demo.gif) |
 | `JinghaoZhao__podlocal.jpg` | [JinghaoZhao/podlocal](https://github.com/JinghaoZhao/podlocal) | MIT | [source](https://raw.githubusercontent.com/JinghaoZhao/podlocal/HEAD/assets/social-preview.png) |
 | `lemoncloud-io__doki.jpg` | [lemoncloud-io/doki](https://github.com/lemoncloud-io/doki) | MIT | [source](https://raw.githubusercontent.com/lemoncloud-io/doki/HEAD/docs/assets/viewer-read-light.webp) |
+| `loredesk__loredesk.gif` | [loredesk/loredesk](https://github.com/loredesk/loredesk) | MIT | [source](https://raw.githubusercontent.com/loredesk/loredesk/HEAD/docs/demo.gif) |
 | `Marker-Inc-Korea__AutoRAG.jpg` | [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) | Apache-2.0 | [source](https://raw.githubusercontent.com/Marker-Inc-Korea/AutoRAG/HEAD/assets/autorag-agent-social-preview.png) |
 | `mhmtsrfglu__superwiki.jpg` | [mhmtsrfglu/superwiki](https://github.com/mhmtsrfglu/superwiki) | MIT | [source](https://raw.githubusercontent.com/mhmtsrfglu/superwiki/HEAD/assets/viewer-waves-light.png) |
 | `mlimarenko__IronRAG.gif` | [mlimarenko/IronRAG](https://github.com/mlimarenko/IronRAG) | MIT | [source](https://raw.githubusercontent.com/mlimarenko/IronRAG/HEAD/docs/assets/readme-flow.gif) |
@@ -36,3 +38,4 @@ authors and stay under the license of the project they come from. To have one re
 | `wenlan-app__wenlan.jpg` | [wenlan-app/wenlan](https://github.com/wenlan-app/wenlan) | Apache-2.0 | [source](https://raw.githubusercontent.com/wenlan-app/wenlan/HEAD/docs/assets/wenlan-knowledge-network.png) |
 | `xerj-org__xerj.jpg` | [xerj-org/xerj](https://github.com/xerj-org/xerj) | Apache-2.0 | [source](https://raw.githubusercontent.com/xerj-org/xerj/HEAD/docs/media/demo-poster.png) |
 | `XinYao-Labs__personal-os-wiki.gif` | [XinYao-Labs/personal-os-wiki](https://github.com/XinYao-Labs/personal-os-wiki) | MIT | [source](https://raw.githubusercontent.com/XinYao-Labs/personal-os-wiki/HEAD/docs/assets/demo/personal-os-wiki-readme-demo.en.gif) |
+| `zosmaai__kosha.gif` | [zosmaai/kosha](https://github.com/zosmaai/kosha) | MIT | [source](https://raw.githubusercontent.com/zosmaai/kosha/HEAD/web/public/demo.gif) |

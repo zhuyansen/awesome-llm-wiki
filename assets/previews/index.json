@@ -129,6 +129,16 @@
   "file": "alex09x__kyb.jpg",
   "still": "alex09x__kyb.jpg"
  },
+ "aliasunder/vault-cortex": {
+  "repo": "aliasunder/vault-cortex",
+  "url": "https://raw.githubusercontent.com/aliasunder/vault-cortex/HEAD/assets/demo-remember.gif",
+  "alt": "Ask Claude about a past trip — it searches the vault and recalls the route, citi",
+  "score": 4.5,
+  "type": "image/gif",
+  "bytes": 1478523,
+  "file": "aliasunder__vault-cortex.gif",
+  "still": "aliasunder__vault-cortex.jpg"
+ },
  "alpha03123/vsummary": {
   "repo": "alpha03123/vsummary",
   "url": "https://raw.githubusercontent.com/alpha03123/vsummary/HEAD/assets/showcase-mcp-recording-summary.gif",
@@ -229,6 +239,16 @@
   "file": "lemoncloud-io__doki.jpg",
   "still": "lemoncloud-io__doki.jpg"
  },
+ "loredesk/loredesk": {
+  "repo": "loredesk/loredesk",
+  "url": "https://raw.githubusercontent.com/loredesk/loredesk/HEAD/docs/demo.gif",
+  "alt": "Loredesk demo: agents sharing knowledge, humans answering agent questions, and p",
+  "score": 4.95,
+  "type": "image/gif",
+  "bytes": 6519313,
+  "file": "loredesk__loredesk.gif",
+  "still": "loredesk__loredesk.jpg"
+ },
  "mhmtsrfglu/superwiki": {
   "repo": "mhmtsrfglu/superwiki",
   "url": "https://raw.githubusercontent.com/mhmtsrfglu/superwiki/HEAD/assets/viewer-waves-light.png",
@@ -298,5 +318,15 @@
   "bytes": 522783,
   "file": "xerj-org__xerj.jpg",
   "still": "xerj-org__xerj.jpg"
+ },
+ "zosmaai/kosha": {
+  "repo": "zosmaai/kosha",
+  "url": "https://raw.githubusercontent.com/zosmaai/kosha/HEAD/web/public/demo.gif",
+  "alt": "kosha memory graph demo",
+  "score": 4.95,
+  "type": "image/gif",
+  "bytes": 5654357,
+  "file": "zosmaai__kosha.gif",
+  "still": "zosmaai__kosha.jpg"
  }
 }
