@@ -177,6 +177,7 @@ The questions are answered by a decision model reading each README, not by hand.
 | [XinYao-Labs/personal-os-wiki](https://github.com/XinYao-Labs/personal-os-wiki) | 8 | Local-first Personal OS + Markdown Wiki for AI agents: LLM Wiki-style knowledge graph, task claiming, and reviewable execution | [SAFE](https://agentskillshub.top/skill/XinYao-Labs/personal-os-wiki/) |
 | [ckryptickunal/OpenWiki](https://github.com/ckryptickunal/OpenWiki) | 8 | Turn YouTube videos, playlists, channels, blogs & notes into a linked Markdown knowledge base (LLM wiki / second brain). Obsidian-compatible. Gemini,… | [SAFE](https://agentskillshub.top/skill/ckryptickunal/OpenWiki/) |
 | [lemoncloud-io/doki](https://github.com/lemoncloud-io/doki) | 6 | AI second brain vault for Obsidian — an agent compiles web clippings into a cited Markdown wiki. Claude Code + Git, model-neutral. 옵시디언 기반 AI 지식관리(PK… | [SAFE](https://agentskillshub.top/skill/lemoncloud-io/doki/) |
+| [ReMynd MCP](https://github.com/move37-com/remynd-mcp) | - | MCP server giving Claude Code, Codex, or any MCP agent local photographic memory stored on your computer by default. | - |
 
 <a id="type-rag_platform"></a>
 ## 🏗 RAG platforms
