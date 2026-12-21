@@ -16,6 +16,7 @@ authors and stay under the license of the project they come from. To have one re
 | `bibinprathap__VeritasGraph.gif` | [bibinprathap/VeritasGraph](https://github.com/bibinprathap/VeritasGraph) | MIT | [source](https://raw.githubusercontent.com/bibinprathap/VeritasGraph/restored-main/demos/policy-compliance/demo.gif) |
 | `Cashara-io__cupel.jpg` | [Cashara-io/cupel](https://github.com/Cashara-io/cupel) | MIT | [source](https://raw.githubusercontent.com/Cashara-io/cupel/HEAD/docs/images/eunomia-launch-film-poster.jpg) |
 | `ckryptickunal__OpenWiki.jpg` | [ckryptickunal/OpenWiki](https://github.com/ckryptickunal/OpenWiki) | MIT | [source](https://raw.githubusercontent.com/ckryptickunal/OpenWiki/HEAD/site/img/launch-poster.jpg) |
+| `elsefind__dir2mcp.gif` | [elsefind/dir2mcp](https://github.com/elsefind/dir2mcp) | MIT | [source](https://raw.githubusercontent.com/elsefind/dir2mcp/HEAD/assets/demo.gif) |
 | `Endgame-Labs__cerebro.gif` | [Endgame-Labs/cerebro](https://github.com/Endgame-Labs/cerebro) | MIT | [source](https://raw.githubusercontent.com/Endgame-Labs/cerebro/main/docs/art/cerebro.light.gif) |
 | `evergreen-it-dev__folio.jpg` | [evergreen-it-dev/folio](https://github.com/evergreen-it-dev/folio) | MIT | [source](https://raw.githubusercontent.com/evergreen-it-dev/folio/HEAD/docs/images/pdf.png) |
 | `fynnfluegge__rocketnotes.jpg` | [fynnfluegge/rocketnotes](https://github.com/fynnfluegge/rocketnotes) | Apache-2.0 | [source](https://github.com/user-attachments/assets/82041555-ba66-400e-a899-8f9c1bc70bcf) |

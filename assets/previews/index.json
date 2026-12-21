@@ -179,6 +179,16 @@
   "file": "ckryptickunal__OpenWiki.jpg",
   "still": "ckryptickunal__OpenWiki.jpg"
  },
+ "elsefind/dir2mcp": {
+  "repo": "elsefind/dir2mcp",
+  "url": "https://raw.githubusercontent.com/elsefind/dir2mcp/HEAD/assets/demo.gif",
+  "alt": "Terminal demo: a folder holds three Markdown notes. dir2mcp up starts the server",
+  "score": 4.7,
+  "type": "image/gif",
+  "bytes": 199694,
+  "file": "elsefind__dir2mcp.gif",
+  "still": "elsefind__dir2mcp.jpg"
+ },
  "evergreen-it-dev/folio": {
   "repo": "evergreen-it-dev/folio",
   "url": "https://raw.githubusercontent.com/evergreen-it-dev/folio/HEAD/docs/images/pdf.png",
