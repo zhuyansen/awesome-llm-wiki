@@ -89,6 +89,16 @@
   "file": "MrDoe__OpenCodeRAG.jpg",
   "still": "MrDoe__OpenCodeRAG.jpg"
  },
+ "Open-Source-Legal/OpenContracts": {
+  "repo": "Open-Source-Legal/OpenContracts",
+  "url": "https://raw.githubusercontent.com/Open-Source-Legal/OpenContracts/HEAD/docs/assets/images/gifs/demo-2-explore-and-ask.gif",
+  "alt": "Explore the citation graph — inline citations, the references panel, and grounde",
+  "score": 4.55,
+  "type": "image/gif",
+  "bytes": 9762418,
+  "file": "Open-Source-Legal__OpenContracts.gif",
+  "still": "Open-Source-Legal__OpenContracts.jpg"
+ },
  "StanislavV01/pdfctx": {
   "repo": "StanislavV01/pdfctx",
   "url": "https://raw.githubusercontent.com/StanislavV01/pdfctx/main/docs/demo.png",
