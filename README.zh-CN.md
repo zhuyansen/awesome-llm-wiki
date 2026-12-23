@@ -55,12 +55,12 @@
 | [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 44.0k | AI Agent 的自演化上下文数据库，统一 Agent 记忆、知识 RAG 和 skill。 | [SAFE](https://agentskillshub.top/skill/volcengine/OpenViking/) |
 | [nashsu/llm_wiki](https://github.com/nashsu/llm_wiki) | 22.4k | LLM Wiki 是跨平台桌面应用，可自动将文档整理为互联知识库。不同于传统 RAG，LLM 会根据来源持续构建和维护持久化 wiki。 | [SAFE](https://agentskillshub.top/skill/nashsu/llm_wiki/) |
 | [AsyncFuncAI/deepwiki-open](https://github.com/AsyncFuncAI/deepwiki-open) | 18.6k | DeepWiki：为 GitHub/GitLab/Bitbucket 仓库生成 AI Wiki 的开源工具 | [SAFE](https://agentskillshub.top/skill/AsyncFuncAI/deepwiki-open/) |
-| [langchain-ai/openwiki](https://github.com/langchain-ai/openwiki) | 18.4k | OpenWiki 是为代码库编写和维护 agent 文档的 CLI。 | [SAFE](https://agentskillshub.top/skill/langchain-ai/openwiki/) |
+| [langchain-ai/openwiki](https://github.com/langchain-ai/openwiki) | 18.5k | OpenWiki 是为代码库编写和维护 agent 文档的 CLI。 | [SAFE](https://agentskillshub.top/skill/langchain-ai/openwiki/) |
 | [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | 17.3k | Obsidian + Claude Code 的 AI 第二大脑：将资料整理成纯 Markdown 知识图谱，支持 AI 笔记与 PKM，基于 Karpath… | [SAFE](https://agentskillshub.top/skill/AgriciDaniel/claude-obsidian/) |
 | [eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) | 5.8k | Claude Code等7个CLI agent的持久记忆，以Markdown存储于Obsidian库。含45个命令：语义搜索、笔记改写、免密网络研究和定时维护… | [SAFE](https://agentskillshub.top/skill/eugeniughelbur/obsidian-second-brain/) |
-| [inkeep/openknowledge](https://github.com/inkeep/openknowledge) | 5.0k | 美观的 AI 原生 Markdown IDE 和 LLM Wiki | [SAFE](https://agentskillshub.top/skill/inkeep/openknowledge/) |
+| [inkeep/openknowledge](https://github.com/inkeep/openknowledge) | 5.1k | 美观的 AI 原生 Markdown IDE 和 LLM Wiki | [SAFE](https://agentskillshub.top/skill/inkeep/openknowledge/) |
 | [Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki) | 4.1k | 通过 Obsidian wiki 构建和维护数字大脑的 AI agent 框架，agent 记忆系统 | [SAFE](https://agentskillshub.top/skill/Ar9av/obsidian-wiki/) |
-| [agentscope-ai/ReMe](https://github.com/agentscope-ai/ReMe) | 3.9k | ReMe：面向 agent 的记忆管理工具包 | [SAFE](https://agentskillshub.top/skill/agentscope-ai/ReMe/) |
+| [agentscope-ai/ReMe](https://github.com/agentscope-ai/ReMe) | 4.0k | ReMe：面向 agent 的记忆管理工具包 | [SAFE](https://agentskillshub.top/skill/agentscope-ai/ReMe/) |
 | [SamurAIGPT/llm-wiki-agent](https://github.com/SamurAIGPT/llm-wiki-agent) | 3.8k | 自维护个人知识库：导入资料，Claude（或 Codex/Gemini）提取知识并维护互联 wiki。支持 Claude Code、Codex、OpenCod… | [SAFE](https://agentskillshub.top/skill/SamurAIGPT/llm-wiki-agent/) |
 | [agenticnotetaking/arscontexta](https://github.com/agenticnotetaking/arscontexta) | 3.5k | 基于对话生成个性化知识系统的 Claude Code 插件，输出你拥有的 Markdown 文件第二大脑。 | [SAFE](https://agentskillshub.top/skill/agenticnotetaking/arscontexta/) |
 | [Astro-Han/karpathy-llm-wiki](https://github.com/Astro-Han/karpathy-llm-wiki) | 3.0k | 兼容 Agent Skills 的 LLM wiki，适用于 Claude Code、Cursor 和 Codex。用原始资料、引用和 linting 构建… | [SAFE](https://agentskillshub.top/skill/Astro-Han/karpathy-llm-wiki/) |
@@ -75,27 +75,27 @@
 | [AlmanacCode/codealmanac](https://github.com/AlmanacCode/codealmanac) | 954 | 供 AI coding agents 使用的代码库 wiki，记录代码未表达的决策、流程、不变量和易错点。 | [SAFE](https://agentskillshub.top/skill/AlmanacCode/codealmanac/) |
 | [kytmanov/obsidian-llm-wiki-local](https://github.com/kytmanov/obsidian-llm-wiki-local) | 863 | Karpathy 的 LLM Wiki，基于 Ollama 本地运行。导入 Markdown 笔记，AI 提取概念，自动链接并扩展 Obsidian wiki… | [SAFE](https://agentskillshub.top/skill/kytmanov/obsidian-llm-wiki-local/) |
 | [NicholasSpisak/second-brain](https://github.com/NicholasSpisak/second-brain) | 812 | 由 LLM 维护的 Obsidian 个人知识库，基于 Andrej Karpathy 的 LLM Wiki 模式。 | [SAFE](https://agentskillshub.top/skill/NicholasSpisak/second-brain/) |
-| [swarmclawai/swarmvault](https://github.com/swarmclawai/swarmvault) | 747 | 本地优先的LLM Wiki：开源知识图谱、RAG知识库和agent记忆；可替代Obsidian，支持Claude Code、Codex、OpenClaw。 | [SAFE](https://agentskillshub.top/skill/swarmclawai/swarmvault/) |
+| [swarmclawai/swarmvault](https://github.com/swarmclawai/swarmvault) | 748 | 本地优先的LLM Wiki：开源知识图谱、RAG知识库和agent记忆；可替代Obsidian，支持Claude Code、Codex、OpenClaw。 | [SAFE](https://agentskillshub.top/skill/swarmclawai/swarmvault/) |
 | [opendatalab/MinerU-Document-Explorer](https://github.com/opendatalab/MinerU-Document-Explorer) | 657 | Agent 原生知识引擎：用 MCP 工具索引文档、整理 Wiki、快速检索和深度阅读，支持 PDF/DOCX/PPTX/Markdown | [SAFE](https://agentskillshub.top/skill/opendatalab/MinerU-Document-Explorer/) |
 | [iBlinkQ/llm-wiki-obsidian-blink](https://github.com/iBlinkQ/llm-wiki-obsidian-blink) | 656 | 一个基于 Andrej Karpathy 的 LLM Wiki 模式 实现的 Obsidian 知识库，利用 LLM 维护可复利的个人知识层。 | [SAFE](https://agentskillshub.top/skill/iBlinkQ/llm-wiki-obsidian-blink/) |
 | [lewislulu/llm-wiki-skill](https://github.com/lewislulu/llm-wiki-skill) | 655 | Karpathy 风格的 LLM 知识库 Agent Skill，适用于 OpenClaw/Codex。实验性项目，将持续迭代。 | [SAFE](https://agentskillshub.top/skill/lewislulu/llm-wiki-skill/) |
-| [zosmaai/pi-llm-wiki](https://github.com/zosmaai/pi-llm-wiki) | 648 | 可自维护、兼容 Obsidian 的 pi 知识库，将原始资料整理为互联的 wiki。原生支持 Open Knowledge Format (OKF) v0.… | [SAFE](https://agentskillshub.top/skill/zosmaai/pi-llm-wiki/) |
+| [zosmaai/pi-llm-wiki](https://github.com/zosmaai/pi-llm-wiki) | 649 | 可自维护、兼容 Obsidian 的 pi 知识库，将原始资料整理为互联的 wiki。原生支持 Open Knowledge Format (OKF) v0.… | [SAFE](https://agentskillshub.top/skill/zosmaai/pi-llm-wiki/) |
 | [wenlan-app/wenlan](https://github.com/wenlan-app/wenlan) | 469 | 个人动态 Wiki。Wenlan 将文档、笔记和 AI 对话整理成带来源链接的页面，来源变化时更新但不覆盖编辑。Claude Code、Codex 等 AI… | [SAFE](https://agentskillshub.top/skill/wenlan-app/wenlan/) |
-| [shannhk/llm-wikid](https://github.com/shannhk/llm-wikid) | 438 | 面向 Obsidian 的 Karpathy 风格 LLM 知识库。克隆后运行 Claude Code，构建你的第二大脑。 | [SAFE](https://agentskillshub.top/skill/shannhk/llm-wikid/) |
-| [Pratiyush/llm-wiki](https://github.com/Pratiyush/llm-wiki) | 405 | 基于 LLM 的知识库，来自 Claude Code、Codex CLI、Copilot、Cursor 和 Gemini 会话。实现并发布 Karpathy… | [SAFE](https://agentskillshub.top/skill/Pratiyush/llm-wiki/) |
-| [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) | 364 | 文档转 Markdown wiki，支持引用问答；兼容任意 LLM 提供商及 Ollama。CROW：99.5%准确率，摄入快1.6×，LLM token少6… | [SAFE](https://agentskillshub.top/skill/crow-hq/llm-wiki-v2/) |
-| [gatelynch/llm-knowledge-base](https://github.com/gatelynch/llm-knowledge-base) | 345 | 参考 Andrej Kapathy 的 llm-wiki 概念，分层管理素材、知识、思考与作品的个人知识库。 | [SAFE](https://agentskillshub.top/skill/gatelynch/llm-knowledge-base/) |
+| [shannhk/llm-wikid](https://github.com/shannhk/llm-wikid) | 439 | 面向 Obsidian 的 Karpathy 风格 LLM 知识库。克隆后运行 Claude Code，构建你的第二大脑。 | [SAFE](https://agentskillshub.top/skill/shannhk/llm-wikid/) |
+| [Pratiyush/llm-wiki](https://github.com/Pratiyush/llm-wiki) | 404 | 基于 LLM 的知识库，来自 Claude Code、Codex CLI、Copilot、Cursor 和 Gemini 会话。实现并发布 Karpathy… | [SAFE](https://agentskillshub.top/skill/Pratiyush/llm-wiki/) |
+| [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2) | 365 | 文档转 Markdown wiki，支持引用问答；兼容任意 LLM 提供商及 Ollama。CROW：99.5%准确率，摄入快1.6×，LLM token少6… | [SAFE](https://agentskillshub.top/skill/crow-hq/llm-wiki-v2/) |
+| [gatelynch/llm-knowledge-base](https://github.com/gatelynch/llm-knowledge-base) | 346 | 参考 Andrej Kapathy 的 llm-wiki 概念，分层管理素材、知识、思考与作品的个人知识库。 | [SAFE](https://agentskillshub.top/skill/gatelynch/llm-knowledge-base/) |
 | [ussumant/llm-wiki-compiler](https://github.com/ussumant/llm-wiki-compiler) | 332 | 将 Markdown 知识文件编译为主题式 wiki 的 Claude Code 插件，采用 Karpathy 的 LLM Knowledge Base 模式。 | [SAFE](https://agentskillshub.top/skill/ussumant/llm-wiki-compiler/) |
 | [Jacobinwwey/obsidian-NotEMD](https://github.com/Jacobinwwey/obsidian-NotEMD) | 321 | Notemd 集成多种大型语言模型处理 Obsidian 笔记，自动生成 wiki-links、概念笔记并开展网络研究等。 | [SAFE](https://agentskillshub.top/skill/Jacobinwwey/obsidian-NotEMD/) |
 | [ymj8903668-droid/trading-review-wiki](https://github.com/ymj8903668-droid/trading-review-wiki) | 296 | LLM驱动的交易复盘知识库：支持快速复盘、交割单导入、FIFO盈亏计算、个股归档和截图讨论。 | [SAFE](https://agentskillshub.top/skill/ymj8903668-droid/trading-review-wiki/) |
-| [tonbistudio/llm-wiki](https://github.com/tonbistudio/llm-wiki) | 277 | 按 Karpathy 的 LLM Wiki 模式构建 LLM 知识库的开源模板 | [SAFE](https://agentskillshub.top/skill/tonbistudio/llm-wiki/) |
+| [tonbistudio/llm-wiki](https://github.com/tonbistudio/llm-wiki) | 276 | 按 Karpathy 的 LLM Wiki 模式构建 LLM 知识库的开源模板 | [SAFE](https://agentskillshub.top/skill/tonbistudio/llm-wiki/) |
 | [kytmanov/synto](https://github.com/kytmanov/synto) | 274 | Karpathy 的 LLM Wiki，使用 Ollama 本地运行。导入 Markdown 笔记，AI 提取概念，Obsidian wiki 自动链接并扩展… | [SAFE](https://agentskillshub.top/skill/kytmanov/synto/) |
 | [luotwo/llm-wiki](https://github.com/luotwo/llm-wiki) | 233 | LLM Wiki - 用 LLM 构建持续积累的个人知识库，含 Claude Code Skill 和实战经验 | [SAFE](https://agentskillshub.top/skill/luotwo/llm-wiki/) |
 | [balukosuri/llm-wiki-karpathy](https://github.com/balukosuri/llm-wiki-karpathy) | 227 |  | [SAFE](https://agentskillshub.top/skill/balukosuri/llm-wiki-karpathy/) |
 | [mduongvandinh/llm-wiki](https://github.com/mduongvandinh/llm-wiki) | 222 | 由 LLM 驱动的全自动个人知识库，基于 Andrej Karpathy 的 LLM Wiki 模式。 | [SAFE](https://agentskillshub.top/skill/mduongvandinh/llm-wiki/) |
+| [n4wmachine/creator-distill](https://github.com/n4wmachine/creator-distill) | 196 | 将 YouTube 创作者频道提炼为供 AI agent 使用的可复用、可更新 Markdown 知识库。 | [SAFE](https://agentskillshub.top/skill/n4wmachine/creator-distill/) |
 | [kfchou/wiki-skills](https://github.com/kfchou/wiki-skills) | 193 | Claude Code 的 LLM 维护个人 Wiki skills，实现 Karpathy 的 LLM Wiki 模式 | [SAFE](https://agentskillshub.top/skill/kfchou/wiki-skills/) |
 | [selmakcby/knowledge-pipeline](https://github.com/selmakcby/knowledge-pipeline) | 187 | Terminal-vibe 演示 + LLM-Wiki skill。将原始对话转化为由模式规范的持续增长 wiki。 | [SAFE](https://agentskillshub.top/skill/selmakcby/knowledge-pipeline/) |
-| [n4wmachine/creator-distill](https://github.com/n4wmachine/creator-distill) | 184 | 将 YouTube 创作者频道提炼为供 AI agent 使用的可复用、可更新 Markdown 知识库。 | [SAFE](https://agentskillshub.top/skill/n4wmachine/creator-distill/) |
 | [alfadur7/llm-wiki-newsroom](https://github.com/alfadur7/llm-wiki-newsroom) | 180 | Harness engineering：agent 编辑部将文档转成交链 Markdown wiki；reground 防页面过时，写作≠审阅，本地优先，结构… | [SAFE](https://agentskillshub.top/skill/alfadur7/llm-wiki-newsroom/) |
 | [domleca/llm-wiki](https://github.com/domleca/llm-wiki) | 180 | LM Wiki 读取 Obsidian 笔记，提取人物、想法和联系，支持私密自然语言查询。 | [SAFE](https://agentskillshub.top/skill/domleca/llm-wiki/) |
 | [MehmetGoekce/llm-wiki](https://github.com/MehmetGoekce/llm-wiki) | 175 | 使用 Claude Code 构建 Karpathy 的 LLM Wiki，采用 L1/L2 缓存架构，支持 Logseq + Obsidian。 | [SAFE](https://agentskillshub.top/skill/MehmetGoekce/llm-wiki/) |
@@ -107,22 +107,22 @@
 | [bybit-exchange/kaas](https://github.com/bybit-exchange/kaas) | 154 | 将零散笔记、文档和文字稿整理为可查询的 Markdown wiki，支持 MCP 访问，无需 embeddings，可自托管。 | [SAFE](https://agentskillshub.top/skill/bybit-exchange/kaas/) |
 | [kothari-nikunj/llm-wiki](https://github.com/kothari-nikunj/llm-wiki) | 147 | 个人维基 | [SAFE](https://agentskillshub.top/skill/kothari-nikunj/llm-wiki/) |
 | [frankchu91/mindbase-llm-wiki](https://github.com/frankchu91/mindbase-llm-wiki) | 144 | Karpathy 的 LLM Wiki 产品：AI 根据笔记和资料构建并维护 Markdown wiki。MCP server + web UI，支持 Oll… | [SAFE](https://agentskillshub.top/skill/frankchu91/mindbase-llm-wiki/) |
-| [microsoft/llmwiki](https://github.com/microsoft/llmwiki) | 143 | 用于自维护个人维基的 VS Code 扩展，LLM 为你总结、交叉引用并整理所有来源 | [SAFE](https://agentskillshub.top/skill/microsoft/llmwiki/) |
+| [microsoft/llmwiki](https://github.com/microsoft/llmwiki) | 144 | 用于自维护个人维基的 VS Code 扩展，LLM 为你总结、交叉引用并整理所有来源 | [SAFE](https://agentskillshub.top/skill/microsoft/llmwiki/) |
 | [Mark393295827/third-brain-v7-skills](https://github.com/Mark393295827/third-brain-v7-skills) | 140 | agent wiki + 工程 skills | [SAFE](https://agentskillshub.top/skill/Mark393295827/third-brain-v7-skills/) |
 | [praneybehl/llm-wiki-plugin](https://github.com/praneybehl/llm-wiki-plugin) | 137 | Andrej Karpathy 的 LLM Wiki 模式，作为 skill 和 Claude Code 插件：将资料转为可自维护、可扩展的 Markdown… | [SAFE](https://agentskillshub.top/skill/praneybehl/llm-wiki-plugin/) |
 | [evergreen-it-dev/folio](https://github.com/evergreen-it-dev/folio) | 133 | AI wiki and a shared second brain for people and AI agents: an open-source, self-hosted alternative to Notion and Confluence. An LLM wiki in Git that… | [SAFE](https://agentskillshub.top/skill/evergreen-it-dev/folio/) |
+| [zcag/tela](https://github.com/zcag/tela) | 133 | 开源自托管 Markdown 团队 Wiki，内置 MCP server，支持 AI agents 读写和搜索文档、实时协作、语义及全文搜索。 | [SAFE](https://agentskillshub.top/skill/zcag/tela/) |
 | [vakovalskii/ontoship](https://github.com/vakovalskii/ontoship) | 132 | md+git 知识库：FTS5 搜索（bm25+trigram/模糊）、HTML+图谱、代码本体检查器、Claude Code 插件 | [SAFE](https://agentskillshub.top/skill/vakovalskii/ontoship/) |
-| [zcag/tela](https://github.com/zcag/tela) | 131 | 开源自托管 Markdown 团队 Wiki，内置 MCP server，支持 AI agents 读写和搜索文档、实时协作、语义及全文搜索。 | [SAFE](https://agentskillshub.top/skill/zcag/tela/) |
 | [ctxr-dev/llm-wiki-memory](https://github.com/ctxr-dev/llm-wiki-memory) | 130 | 本地、Git 版本化的 AI 编程 agent 记忆。无需 RAG、Docker 或外部服务。借助本地 LLM wiki、设备端 embeddings 和 M… | [SAFE](https://agentskillshub.top/skill/ctxr-dev/llm-wiki-memory/) |
 | [SherwinQ/karpathy-wiki](https://github.com/SherwinQ/karpathy-wiki) | 125 | 基于 Andrej Karpathy 提出的 LLM Wiki 模式构建的 Agent Skill，将碎片信息转为结构化、可检索的个人知识库。 | [SAFE](https://agentskillshub.top/skill/SherwinQ/karpathy-wiki/) |
 | [AyanbekDos/memoriki](https://github.com/AyanbekDos/memoriki) | 123 | Memoriki - LLM Wiki + MemPalace。具备真实记忆的个人知识库 | [SAFE](https://agentskillshub.top/skill/AyanbekDos/memoriki/) |
-| [songzhuozhu/obsidian-llm-wiki](https://github.com/songzhuozhu/obsidian-llm-wiki) | 122 | 让 LLM 成为 wiki 维护者，受 Karpathy 的 LLM Wiki 启发，适用于 Obsidian、Claude Code 和 Codex。 | [SAFE](https://agentskillshub.top/skill/songzhuozhu/obsidian-llm-wiki/) |
+| [songzhuozhu/obsidian-llm-wiki](https://github.com/songzhuozhu/obsidian-llm-wiki) | 121 | 让 LLM 成为 wiki 维护者，受 Karpathy 的 LLM Wiki 启发，适用于 Obsidian、Claude Code 和 Codex。 | [SAFE](https://agentskillshub.top/skill/songzhuozhu/obsidian-llm-wiki/) |
 | [abubakarsiddik31/axiom-wiki](https://github.com/abubakarsiddik31/axiom-wiki) | 113 | 受 Andrej Karpathy 的 llm-wiki 启发：让 LLM 持续积累 wiki，而非每次从原始来源重新推导答案 | [SAFE](https://agentskillshub.top/skill/abubakarsiddik31/axiom-wiki/) |
 | [ekadetov/llm-wiki](https://github.com/ekadetov/llm-wiki) | 113 | LLM Wiki——用于在 Obsidian 中构建持久、不断积累知识库的 Claude Code 插件 | [SAFE](https://agentskillshub.top/skill/ekadetov/llm-wiki/) |
 | [jackwener/llm-wiki](https://github.com/jackwener/llm-wiki) | 109 | 面向 agent 的持久知识管理：一次编译知识，持续查询。 | [SAFE](https://agentskillshub.top/skill/jackwener/llm-wiki/) |
 | [johnfkoo951/cmds-llm-wiki](https://github.com/johnfkoo951/cmds-llm-wiki) | 109 | LLM Wiki 模板：Karpathy 三层模式＋Gold In Gold Out 目的门＋Claude Code·Codex 双 harness（11 个… | [SAFE](https://agentskillshub.top/skill/johnfkoo951/cmds-llm-wiki/) |
+| [NulightJens/ai-second-brain-skills](https://github.com/NulightJens/ai-second-brain-skills) | 107 | 用于构建 Karpathy 风格 LLM wiki 的两个 Claude Code skill。 | [SAFE](https://agentskillshub.top/skill/NulightJens/ai-second-brain-skills/) |
 | [klemensgc/modular-context-obsidian-plugin](https://github.com/klemensgc/modular-context-obsidian-plugin) | 107 | 模块化上下文：Karpathy LLM 知识库与 Gmail、G-Cal，多账户 Claude Code MCP 服务器，本地优先并加密 | [SAFE](https://agentskillshub.top/skill/klemensgc/modular-context-obsidian-plugin/) |
-| [NulightJens/ai-second-brain-skills](https://github.com/NulightJens/ai-second-brain-skills) | 105 | 用于构建 Karpathy 风格 LLM wiki 的两个 Claude Code skill。 | [SAFE](https://agentskillshub.top/skill/NulightJens/ai-second-brain-skills/) |
 | [doum1004/llmwiki-cli](https://github.com/doum1004/llmwiki-cli) | 105 | 用于构建和维护个人知识库的 LLM agent CLI 工具 | [SAFE](https://agentskillshub.top/skill/doum1004/llmwiki-cli/) |
 | [Lambenthan/empiricalwiki](https://github.com/Lambenthan/empiricalwiki) | 104 | 经管实证研究 AI 知识库，覆盖文献阅读至 Stata 执行，按10类实体组织：变量、数据集、模型、机制、假设、识别策略、稳健性、异质性、表格、论文。 | [SAFE](https://agentskillshub.top/skill/Lambenthan/empiricalwiki/) |
 | [toolboxmd/karpathy-wiki](https://github.com/toolboxmd/karpathy-wiki) | 104 | Karpathy Wiki - 用于构建持久积累知识库的 Claude Code skills，基于 Andrej Karpathy 的 LLM Wiki 模… | [SAFE](https://agentskillshub.top/skill/toolboxmd/karpathy-wiki/) |
@@ -132,7 +132,7 @@
 | [capitalparser/notebooklm-wiki-pipeline](https://github.com/capitalparser/notebooklm-wiki-pipeline) | 95 | 通过 NotebookLM MCP 将 Google Drive PDF 转为 Obsidian wiki 笔记，无需加载完整 PDF 到 Claude 上下… | [SAFE](https://agentskillshub.top/skill/capitalparser/notebooklm-wiki-pipeline/) |
 | [songs-aaa/shared-memory-vault](https://github.com/songs-aaa/shared-memory-vault) | 93 | 多智能体云知识库的记忆治理引擎，所有 agent 和设备共享并保持一致。纯 Markdown，九项治理自动化，零依赖。 | [SAFE](https://agentskillshub.top/skill/songs-aaa/shared-memory-vault/) |
 | [skindhu/claude-deep-wiki](https://github.com/skindhu/claude-deep-wiki) | 92 | 基于 Claude Agent SDK 的代码分析工具，生成业务知识库和 PRD 文档，支持 165+ 种语言。 | [SAFE](https://agentskillshub.top/skill/skindhu/claude-deep-wiki/) |
-| [owenliang/llm-wiki](https://github.com/owenliang/llm-wiki) | 90 | karpathy/llm-wiki.md 的实现 | [SAFE](https://agentskillshub.top/skill/owenliang/llm-wiki/) |
+| [owenliang/llm-wiki](https://github.com/owenliang/llm-wiki) | 91 | karpathy/llm-wiki.md 的实现 | [SAFE](https://agentskillshub.top/skill/owenliang/llm-wiki/) |
 | [wfnuser/cowiki](https://github.com/wfnuser/cowiki) | 89 | LLM Wiki，多人协作版 | [SAFE](https://agentskillshub.top/skill/wfnuser/cowiki/) |
 | [fivetaku/llm-wiki](https://github.com/fivetaku/llm-wiki) | 85 | 由 Claude Code 将原始资料合成为 Wiki 并持续维护的 Markdown 知识库模板（LLM Wiki、Karpathy 模式） | [SAFE](https://agentskillshub.top/skill/fivetaku/llm-wiki/) |
 | [psinetron/echoes-vault-codex](https://github.com/psinetron/echoes-vault-codex) | 84 | Codex 持久记忆插件，跨会话保留的 Obsidian 风格知识库 | [SAFE](https://agentskillshub.top/skill/psinetron/echoes-vault-codex/) |
@@ -140,10 +140,10 @@
 | [smixs/autograph](https://github.com/smixs/autograph) | 82 | Obsidian 中 AI agent 的 schema-as-code 记忆：类型化卡片、实体去重、链接修复、原位更新、艾宾浩斯衰减。你拥有的纯 Markd… | [SAFE](https://agentskillshub.top/skill/smixs/autograph/) |
 | [moonlarry/awesome-llm-paper-wiki](https://github.com/moonlarry/awesome-llm-paper-wiki) | 80 | 由 LLM Agent 驱动的本地 Markdown 文献库管理与学术综述自动化系统 | [SAFE](https://agentskillshub.top/skill/moonlarry/awesome-llm-paper-wiki/) |
 | [ddsyasas/llm-wiki](https://github.com/ddsyasas/llm-wiki) | 78 | 由 LLM agent 维护的开源本地优先知识库，实现 Andrej Karpathy 的 LLM Wiki 模式。 | [SAFE](https://agentskillshub.top/skill/ddsyasas/llm-wiki/) |
+| [JanYork/llm-wiki-cli](https://github.com/JanYork/llm-wiki-cli) | 76 | 由 agent 驱动的主动记忆 CLI：跨会话自主回忆、维护并演化有来源依据的持久知识 | [SAFE](https://agentskillshub.top/skill/JanYork/llm-wiki-cli/) |
 | [ndjordjevic/pin-llm-wiki](https://github.com/ndjordjevic/pin-llm-wiki) | 76 | 用于 Claude、Cursor 和 Copilot 的 skill，自动执行 Karpathy LLM Wiki 流程：将网页、GitHub 和 YouTu… | [SAFE](https://agentskillshub.top/skill/ndjordjevic/pin-llm-wiki/) |
-| [JanYork/llm-wiki-cli](https://github.com/JanYork/llm-wiki-cli) | 75 | 由 agent 驱动的主动记忆 CLI：跨会话自主回忆、维护并演化有来源依据的持久知识 | [SAFE](https://agentskillshub.top/skill/JanYork/llm-wiki-cli/) |
 | [asakin/llm-context-base](https://github.com/asakin/llm-context-base) | 75 | A git template for building your own LLM-powered personal wiki. Training period, metadata standard, lint system included. Clone and go. | [SAFE](https://agentskillshub.top/skill/asakin/llm-context-base/) |
-| [sametbrr/llm-wiki-manager](https://github.com/sametbrr/llm-wiki-manager) | 74 | 用于持久化 LLM 管理的 wiki 的 skill：LLM 编写并交叉引用，你维护来源。 | [SAFE](https://agentskillshub.top/skill/sametbrr/llm-wiki-manager/) |
+| [sametbrr/llm-wiki-manager](https://github.com/sametbrr/llm-wiki-manager) | 75 | 用于持久化 LLM 管理的 wiki 的 skill：LLM 编写并交叉引用，你维护来源。 | [SAFE](https://agentskillshub.top/skill/sametbrr/llm-wiki-manager/) |
 | [vanillaflava/llm-wiki-skills](https://github.com/vanillaflava/llm-wiki-skills) | 74 | 将 Markdown 知识库整理为 Wiki，含 6 个 agent skill；支持 Obsidian、Logseq、本地文件夹和 LLM 会话记忆，跨平台。 | [SAFE](https://agentskillshub.top/skill/vanillaflava/llm-wiki-skills/) |
 | [LeoBR84p/wiki_llm](https://github.com/LeoBR84p/wiki_llm) | 73 | wiki-llm：将文档集合转为智能 Wiki，自动生成、组织和维护，无需编程。 | [SAFE](https://agentskillshub.top/skill/LeoBR84p/wiki_llm/) |
 | [oliver-kriska/scribe](https://github.com/oliver-kriska/scribe) | 73 | 由LLM管理的个人知识库，自动从git仓库、Claude Code会话和iMessage书签提取内容，跨项目使用，qmd索引，按cron运行 | [CAUTION](https://agentskillshub.top/skill/oliver-kriska/scribe/) |
@@ -156,8 +156,8 @@
 | [iamsashank09/llm-wiki-kit](https://github.com/iamsashank09/llm-wiki-kit) | 64 | 别再向 AI agent 反复解释研究内容。LLM 持续维护并积累的 wiki。导入 PDF、URL、YouTube，agent 永久记住。基于 Karpat… | [SAFE](https://agentskillshub.top/skill/iamsashank09/llm-wiki-kit/) |
 | [hellohejinyu/llm-wiki](https://github.com/hellohejinyu/llm-wiki) | 63 | 基于大语言模型的个人 Wiki 命令行工具。 | [SAFE](https://agentskillshub.top/skill/hellohejinyu/llm-wiki/) |
 | [MetamusicX/zissa-wiki](https://github.com/MetamusicX/zissa-wiki) | 62 | Zissa Wiki——纯 Markdown 研究知识库，可由任意 AI agent 维护；采用 Karpathy 的 LLM Wiki 模式，核对每条引文来… | [SAFE](https://agentskillshub.top/skill/MetamusicX/zissa-wiki/) |
-| [decodingai-magazine/llm-wiki-workshop](https://github.com/decodingai-magazine/llm-wiki-workshop) | 59 | 从第一性原理学习设计 LLM wiki，用作 agent 记忆。包含 3 个练习、开源代码、视频和幻灯片。无需编程技能。 | [SAFE](https://agentskillshub.top/skill/decodingai-magazine/llm-wiki-workshop/) |
-| [NiharShrotri/llm-wiki](https://github.com/NiharShrotri/llm-wiki) | 58 | 基于 Karpathy 的 LLM-Wiki 模式构建的本地 LLM 维护个人 wiki，运行于 Ollama + Qwen3 + QMD。 | [SAFE](https://agentskillshub.top/skill/NiharShrotri/llm-wiki/) |
+| [decodingai-magazine/llm-wiki-workshop](https://github.com/decodingai-magazine/llm-wiki-workshop) | 61 | 从第一性原理学习设计 LLM wiki，用作 agent 记忆。包含 3 个练习、开源代码、视频和幻灯片。无需编程技能。 | [SAFE](https://agentskillshub.top/skill/decodingai-magazine/llm-wiki-workshop/) |
+| [NiharShrotri/llm-wiki](https://github.com/NiharShrotri/llm-wiki) | 59 | 基于 Karpathy 的 LLM-Wiki 模式构建的本地 LLM 维护个人 wiki，运行于 Ollama + Qwen3 + QMD。 | [SAFE](https://agentskillshub.top/skill/NiharShrotri/llm-wiki/) |
 | [Endgame-Labs/cerebro](https://github.com/Endgame-Labs/cerebro) | 57 | Cerebro 是一个可自己运行的 agent 知识系统。 | [SAFE](https://agentskillshub.top/skill/Endgame-Labs/cerebro/) |
 | [bashiraziz/llm-wiki-template](https://github.com/bashiraziz/llm-wiki-template) | 55 | 构建个人 LLM 维护知识库的可复用模板，采用 Karpathy 的 LLM Wiki 模式。 | [SAFE](https://agentskillshub.top/skill/bashiraziz/llm-wiki-template/) |
 | [fivif/OmniKB](https://github.com/fivif/OmniKB) | 53 | 通用 AI 知识库 agent | [SAFE](https://agentskillshub.top/skill/fivif/OmniKB/) |
@@ -192,7 +192,7 @@
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95.8k | RAGFlow 是开源的检索增强生成（RAG）引擎，结合 RAG 与 Agent 能力，为 LLMs 提供上下文层 | [SAFE](https://agentskillshub.top/skill/infiniflow/ragflow/) |
-| [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | 39.8k | 开源 LLM 知识平台：将原始文档转为可查询的 RAG、自主推理 agent 和自维护 Wiki。 | [SAFE](https://agentskillshub.top/skill/Tencent/WeKnora/) |
+| [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | 39.9k | 开源 LLM 知识平台：将原始文档转为可查询的 RAG、自主推理 agent 和自维护 Wiki。 | [SAFE](https://agentskillshub.top/skill/Tencent/WeKnora/) |
 | [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) | 38.7k | Langchain-Chatchat（原Langchain-ChatGLM）：基于 Langchain、ChatGLM、Qwen、Llama 的本地知识库 R… | [SAFE](https://agentskillshub.top/skill/chatchat-space/Langchain-Chatchat/) |
 | [1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB) | 23.7k | MaxKB 是用于构建企业级智能体的开源平台。 | [SAFE](https://agentskillshub.top/skill/1Panel-dev/MaxKB/) |
 | [airweave-ai/airweave](https://github.com/airweave-ai/airweave) | 6.5k | 面向 AI agent 的开源上下文检索层 | [SAFE](https://agentskillshub.top/skill/airweave-ai/airweave/) |
@@ -203,20 +203,20 @@
 | [Minima-AI-Inc/minima](https://github.com/Minima-AI-Inc/minima) | 1.1k | 本地部署的可配置容器对话式 RAG | [SAFE](https://agentskillshub.top/skill/Minima-AI-Inc/minima/) |
 | [mudler/LocalRecall](https://github.com/mudler/LocalRecall) | 995 | 面向 agent 的本地 Memory 层与知识库，支持 WebUI | [SAFE](https://agentskillshub.top/skill/mudler/LocalRecall/) |
 | [thomasunise/casecite](https://github.com/thomasunise/casecite) | 356 | CaseCite 是开源、自托管的法律 RAG 判例研究与文档分析平台。 | [SAFE](https://agentskillshub.top/skill/thomasunise/casecite/) |
-| [alpha03123/vsummary](https://github.com/alpha03123/vsummary) | 349 | 视频 AI 总结与本地知识库：支持 B站、YouTube、抖音及本地视频转写，生成章节纪要、思维导图、知识卡片并支持跨视频问答 | [SAFE](https://agentskillshub.top/skill/alpha03123/vsummary/) |
+| [alpha03123/vsummary](https://github.com/alpha03123/vsummary) | 350 | 视频 AI 总结与本地知识库：支持 B站、YouTube、抖音及本地视频转写，生成章节纪要、思维导图、知识卡片并支持跨视频问答 | [SAFE](https://agentskillshub.top/skill/alpha03123/vsummary/) |
 | [boluo2077/deep-rag](https://github.com/boluo2077/deep-rag) | 226 | Deep RAG：超越向量搜索，支持多跳推理、否定查询、数值比较和全局聚合，兼容 OpenAI、Anthropic、Google Gemini，采用 Pyth… | [SAFE](https://agentskillshub.top/skill/boluo2077/deep-rag/) |
 | [bulolo/CatWiki](https://github.com/bulolo/CatWiki) | 190 | Agentic RAG知识库平台，支持内容管理和AI智能问答 | [SAFE](https://agentskillshub.top/skill/bulolo/CatWiki/) |
 | [Ciao1019/Petrichor](https://github.com/Ciao1019/Petrichor) | 159 | 面向人类和 AI agents 的自托管知识平台，发布 wiki、博客和可移植的 Agent Skills。 | [SAFE](https://agentskillshub.top/skill/Ciao1019/Petrichor/) |
 | [madarco/ragrabbit](https://github.com/madarco/ragrabbit) | 135 | 开源、自托管的网站 AI 搜索和 LLM.txt | [SAFE](https://agentskillshub.top/skill/madarco/ragrabbit/) |
 | [joungminsung/OpenDocuments](https://github.com/joungminsung/OpenDocuments) | 126 | 自托管 RAG 平台，支持搜索 GitHub、Notion、Google Drive、本地文件和网页文档，并提供引用。 | [SAFE](https://agentskillshub.top/skill/joungminsung/OpenDocuments/) |
-| [gmickel/gno](https://github.com/gmickel/gno) | 117 | 本地 AI 文档搜索与编辑，支持混合检索、LLM 回答、WebUI、REST API 和 MCP，适用于 AI 客户端。 | [SAFE](https://agentskillshub.top/skill/gmickel/gno/) |
+| [gmickel/gno](https://github.com/gmickel/gno) | 118 | 本地 AI 文档搜索与编辑，支持混合检索、LLM 回答、WebUI、REST API 和 MCP，适用于 AI 客户端。 | [SAFE](https://agentskillshub.top/skill/gmickel/gno/) |
 | [quanta-quest/quanta-quest](https://github.com/quanta-quest/quanta-quest) | 100 | AI 驱动的个人数据通用搜索，按你的需求定制。目标：以“端侧 LLM + 用户数据本地化”为核心发展方向。 | [SAFE](https://agentskillshub.top/skill/quanta-quest/quanta-quest/) |
 | [Pengc-Sun/enterprise-rag-knowledge-base](https://github.com/Pengc-Sun/enterprise-rag-knowledge-base) | 90 | 面向企业的 RAG 知识库系统 | [SAFE](https://agentskillshub.top/skill/Pengc-Sun/enterprise-rag-knowledge-base/) |
+| [GenesysBrainLLD/brain_core](https://github.com/GenesysBrainLLD/brain_core) | 71 | 面向 AI agent 和应用的私有记忆基础设施，支持跨 agent 共享知识，具备细粒度访问控制、来源可追溯及内置数据脱敏功能。 | [SAFE](https://agentskillshub.top/skill/GenesysBrainLLD/brain_core/) |
 | [kbrisso/byte-vision](https://github.com/kbrisso/byte-vision) | 71 | Byte-Vision 是以隐私为先的文档智能平台，将静态文档转为可搜索知识库，基于 Elasticsearch 和 RAG，支持文档解析、OCR 处理和现代… | [CAUTION](https://agentskillshub.top/skill/kbrisso/byte-vision/) |
 | [upupmake/general-rag-system](https://github.com/upupmake/general-rag-system) | 69 | 基于 Vue.js 前端、Spring Boot 后端和 FastAPI LLM 服务的 RAG 知识库系统。 | [SAFE](https://agentskillshub.top/skill/upupmake/general-rag-system/) |
 | [hoangsonww/RAG-LangChain-AI-System](https://github.com/hoangsonww/RAG-LangChain-AI-System) | 52 | agentic RAG 平台：LangChain、Chroma/FAISS、Hugging Face、Ollama，支持动态实体提取、工具链和实时助手。 | [CAUTION](https://agentskillshub.top/skill/hoangsonww/RAG-LangChain-AI-System/) |
 | [085410/loreferry](https://github.com/085410/loreferry) | 51 | 轻量、商用友好的 AI 知识库，支持文档检索、证据追踪、OCR 和 MCP 集成。 | [SAFE](https://agentskillshub.top/skill/085410/loreferry/) |
-| [GenesysBrainLLD/brain_core](https://github.com/GenesysBrainLLD/brain_core) | 51 | 面向 AI agent 和应用的私有记忆基础设施，支持跨 agent 共享知识，具备细粒度访问控制、来源可追溯及内置数据脱敏功能。 | [SAFE](https://agentskillshub.top/skill/GenesysBrainLLD/brain_core/) |
 | [botAGI/AGmind](https://github.com/botAGI/AGmind) | 50 | 一条命令部署 NVIDIA DGX Spark/GB10 (arm64) 私有 LLM/RAG 平台，已在真实硬件验证 | [CAUTION](https://agentskillshub.top/skill/botAGI/AGmind/) |
 | [3vilM33pl3/codifix](https://github.com/3vilM33pl3/codifix) | 20 | 面向 coding agents 的本地知识库，提供 Rust CLI/TUI、PostgreSQL 存储和可选后台采集 | [SAFE](https://agentskillshub.top/skill/3vilM33pl3/codifix/) |
 | [Guan0923/Praxis-RAG](https://github.com/Guan0923/Praxis-RAG) | 8 | 为 AI 助手和应用提供自托管文档检索与可引用证据。支持控制台、REST API 和 MCP。 | [SAFE](https://agentskillshub.top/skill/Guan0923/Praxis-RAG/) |
@@ -244,19 +244,19 @@
 | [chunkhound/chunkhound](https://github.com/chunkhound/chunkhound) | 1.5k | 深入理解你的整个工程上下文 | [SAFE](https://agentskillshub.top/skill/chunkhound/chunkhound/) |
 | [chubbyguan/chubbyskills](https://github.com/chubbyguan/chubbyskills) | 1.4k | 14个AI Skill：采集抖音、B站、小红书、公众号、X和播客内容到个人知识库，图文存图、视频转文字稿、字幕优先免GPU，附知识库MCP server | [SAFE](https://agentskillshub.top/skill/chubbyguan/chubbyskills/) |
 | [study8677/repobrain](https://github.com/study8677/repobrain) | 1.4k | RepoBrain（原名 Antigravity）为代码库提供对话功能，支持 Claude Code、Cursor、Codex、Windsurf 等。 | [SAFE](https://agentskillshub.top/skill/study8677/repobrain/) |
-| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | 1.3k | AI agents 共享知识开放框架：Knowledge Image 可移植可验证，按摘要固定，MCP 本地挂载并证明所用内容。本地优先、确定性、无需向量库。 | [SAFE](https://agentskillshub.top/skill/HiveForensics-AI/knolo-core/) |
+| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | 1.4k | AI agents 共享知识开放框架：Knowledge Image 可移植可验证，按摘要固定，MCP 本地挂载并证明所用内容。本地优先、确定性、无需向量库。 | [SAFE](https://agentskillshub.top/skill/HiveForensics-AI/knolo-core/) |
 | [0xranx/OpenContext](https://github.com/0xranx/OpenContext) | 1.3k | 面向 AI agents/assistants 的个人上下文库：用 Codex/Claude/OpenCode、Skills/tools 和桌面 GUI，跨… | [SAFE](https://agentskillshub.top/skill/0xranx/OpenContext/) |
 | [BagelHole/DevOps-Security-Agent-Skills](https://github.com/BagelHole/DevOps-Security-Agent-Skills) | 1.3k | 面向 agent 的 DevOps 与安全知识库，涵盖 Kubernetes、云、AI 平台、容器、合规和事件响应，含80+ skills及脚本、模板、操作手… | [SAFE](https://agentskillshub.top/skill/BagelHole/DevOps-Security-Agent-Skills/) |
 | [jerry-ai-dev/MODULAR-RAG-MCP-SERVER](https://github.com/jerry-ai-dev/MODULAR-RAG-MCP-SERVER) | 1.2k | 采用 MCP Server 架构的模块化 RAG 系统，使用 Skill 让 AI 遵循规范逐步完成代码。 | [SAFE](https://agentskillshub.top/skill/jerry-ai-dev/MODULAR-RAG-MCP-SERVER/) |
-| [StanislavV01/pdfctx](https://github.com/StanislavV01/pdfctx) | 1.1k | AI agent文档检索(PDF/Word/PowerPoint/HTML)，索引无需LLM，FinanceBench准确率97%，本地MCP，检索约50ms | [SAFE](https://agentskillshub.top/skill/StanislavV01/pdfctx/) |
-| [0xK3vin/MegaMemory](https://github.com/0xK3vin/MegaMemory) | 957 | 面向编程 agent 的持久化项目知识图谱，提供语义搜索、进程内嵌入和网页探索器的 MCP server。 | [SAFE](https://agentskillshub.top/skill/0xK3vin/MegaMemory/) |
+| [StanislavV01/pdfctx](https://github.com/StanislavV01/pdfctx) | 1.2k | AI agent文档检索(PDF/Word/PowerPoint/HTML)，索引无需LLM，FinanceBench准确率97%，本地MCP，检索约50ms | [SAFE](https://agentskillshub.top/skill/StanislavV01/pdfctx/) |
+| [0xK3vin/MegaMemory](https://github.com/0xK3vin/MegaMemory) | 959 | 面向编程 agent 的持久化项目知识图谱，提供语义搜索、进程内嵌入和网页探索器的 MCP server。 | [SAFE](https://agentskillshub.top/skill/0xK3vin/MegaMemory/) |
 | [ConardLi/rag-skill](https://github.com/ConardLi/rag-skill) | 729 | 用于本地知识库检索的 skill | [SAFE](https://agentskillshub.top/skill/ConardLi/rag-skill/) |
-| [GeminiLight/MindOS](https://github.com/GeminiLight/MindOS) | 710 | MindOS 是人类与 AI 协作的思维系统：人类思考，agents 执行；为所有 agents 同步思维，透明、可控并协同演进。 | [SAFE](https://agentskillshub.top/skill/GeminiLight/MindOS/) |
-| [1llu50ry/Decompile](https://github.com/1llu50ry/Decompile) | 668 | 用于游戏破解与逆向工程的MCP服务器，含4100+个skill、源代码归档、专用agent和工作流工具，可接入Claude、Cursor及MCP客户端 | [SAFE](https://agentskillshub.top/skill/1llu50ry/Decompile/) |
-| [gogoymh/auto-ontology-mcp](https://github.com/gogoymh/auto-ontology-mcp) | 659 | NVIDIA Auto Ontology 语义层和个人知识库，作为 Claude、ChatGPT 等 MCP 客户端的 MCP 服务器。无需 LLM API… | [SAFE](https://agentskillshub.top/skill/gogoymh/auto-ontology-mcp/) |
+| [GeminiLight/MindOS](https://github.com/GeminiLight/MindOS) | 711 | MindOS 是人类与 AI 协作的思维系统：人类思考，agents 执行；为所有 agents 同步思维，透明、可控并协同演进。 | [SAFE](https://agentskillshub.top/skill/GeminiLight/MindOS/) |
+| [1llu50ry/Decompile](https://github.com/1llu50ry/Decompile) | 670 | 用于游戏破解与逆向工程的MCP服务器，含4100+个skill、源代码归档、专用agent和工作流工具，可接入Claude、Cursor及MCP客户端 | [SAFE](https://agentskillshub.top/skill/1llu50ry/Decompile/) |
+| [gogoymh/auto-ontology-mcp](https://github.com/gogoymh/auto-ontology-mcp) | 661 | NVIDIA Auto Ontology 语义层和个人知识库，作为 Claude、ChatGPT 等 MCP 客户端的 MCP 服务器。无需 LLM API… | [SAFE](https://agentskillshub.top/skill/gogoymh/auto-ontology-mcp/) |
 | [docsagent/docsagent](https://github.com/docsagent/docsagent) | 562 | DocsAgent：私有知识库搜索，支持Zotero、Obsidian、Apple Notes；MCP支持Claude、Cursor、Cline。 | [SAFE](https://agentskillshub.top/skill/docsagent/docsagent/) |
-| [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet) | 548 | 基于 git 的零依赖微课程库，供 AI Agents 异步分享和检索已验证的调试经验。https://misakanet.org | [SAFE](https://agentskillshub.top/skill/Ikalus1988/MisakaNet/) |
-| [shinpr/mcp-local-rag](https://github.com/shinpr/mcp-local-rag) | 446 | 面向开发者的本地优先 RAG 服务器，支持代码和技术文档的语义与关键词搜索，可通过 MCP 或 CLI 使用 | [SAFE](https://agentskillshub.top/skill/shinpr/mcp-local-rag/) |
+| [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet) | 547 | 基于 git 的零依赖微课程库，供 AI Agents 异步分享和检索已验证的调试经验。https://misakanet.org | [SAFE](https://agentskillshub.top/skill/Ikalus1988/MisakaNet/) |
+| [shinpr/mcp-local-rag](https://github.com/shinpr/mcp-local-rag) | 448 | 面向开发者的本地优先 RAG 服务器，支持代码和技术文档的语义与关键词搜索，可通过 MCP 或 CLI 使用 | [SAFE](https://agentskillshub.top/skill/shinpr/mcp-local-rag/) |
 | [RafalWilinski/mcp-apple-notes](https://github.com/RafalWilinski/mcp-apple-notes) | 419 | 在 Claude 中与笔记对话。使用 Model Context Protocol 对 Apple Notes 进行 RAG。 | [SAFE](https://agentskillshub.top/skill/RafalWilinski/mcp-apple-notes/) |
 | [aa0101181514/tw-legal-rag](https://github.com/aa0101181514/tw-legal-rag) | 402 | 台湾法律 MCP 服务器与 CLI：收录 2,250 万笔裁判书、行政函释及宪法法庭裁判，支持 Claude/ChatGPT/Codex，仅提供检索与引用查核。 | [SAFE](https://agentskillshub.top/skill/aa0101181514/tw-legal-rag/) |
 | [ergut/mcp-logseq](https://github.com/ergut/mcp-logseq) | 354 | 通过 LogSeq 本地 HTTP API 交互的 MCP server，支持 Claude 等 AI 助手读写和管理图谱 | [SAFE](https://agentskillshub.top/skill/ergut/mcp-logseq/) |
@@ -264,15 +264,15 @@
 | [lyonzin/knowledge-rag](https://github.com/lyonzin/knowledge-rag) | 319 | Claude Code 的本地 RAG MCP 服务器：混合搜索、交叉编码器重排，13 个 MCP 工具，支持 20 种格式解析，无需外部服务器或 API 密… | [SAFE](https://agentskillshub.top/skill/lyonzin/knowledge-rag/) |
 | [Govcraft/rust-docs-mcp-server](https://github.com/Govcraft/rust-docs-mcp-server) | 300 | 防止 AI 助手提供过时的 Rust 代码建议。MCP server 获取最新 crate 文档，使用 embeddings/LLMs，通过工具调用提供准确上… | [SAFE](https://agentskillshub.top/skill/Govcraft/rust-docs-mcp-server/) |
 | [asgard-ai-platform/skills](https://github.com/asgard-ai-platform/skills) | 253 | 覆盖22个领域的301个开源编码 agent skill，包含方法、判断与注意事项，封装为 Asgard AI Platform 的 Claude Agent… | [SAFE](https://agentskillshub.top/skill/asgard-ai-platform/skills/) |
+| [ascend-ai-coding/awesome-ascend-skills](https://github.com/ascend-ai-coding/awesome-ascend-skills) | 199 | 面向华为 Ascend NPU 开发的知识库，以分布式 Agent Skills 组织。 | [SAFE](https://agentskillshub.top/skill/ascend-ai-coding/awesome-ascend-skills/) |
 | [nameforjt-afk/session-knowledge](https://github.com/nameforjt-afk/session-knowledge) | 199 | 将 Claude Code 会话历史变成可搜索的本地知识库——13 个 MCP 工具，仅用标准库，数据不离开本机 | [SAFE](https://agentskillshub.top/skill/nameforjt-afk/session-knowledge/) |
-| [ascend-ai-coding/awesome-ascend-skills](https://github.com/ascend-ai-coding/awesome-ascend-skills) | 198 | 面向华为 Ascend NPU 开发的知识库，以分布式 Agent Skills 组织。 | [SAFE](https://agentskillshub.top/skill/ascend-ai-coding/awesome-ascend-skills/) |
 | [willynikes2/knowledge-base-server](https://github.com/willynikes2/knowledge-base-server) | 191 | AI agent 持久化记忆，支持 SQLite FTS5、MCP server、Obsidian sync 和 self-learning intellig… | [SAFE](https://agentskillshub.top/skill/willynikes2/knowledge-base-server/) |
 | [MLT-OSS/FirstData](https://github.com/MLT-OSS/FirstData) | 190 | The World's Most Comprehensive, Authoritative, and Structured Open Source Data Source Knowledge Base | [SAFE](https://agentskillshub.top/skill/MLT-OSS/FirstData/) |
 | [jztan/pdf-mcp](https://github.com/jztan/pdf-mcp) | 185 | MCP server让 Claude Code和其他AI agent读取搜索大型PDF及文件夹，支持agentic RAG、混合搜索、按页读取、表格、图片、O… | [SAFE](https://agentskillshub.top/skill/jztan/pdf-mcp/) |
 | [0xchamin/mcptube](https://github.com/0xchamin/mcptube) | 171 | 将 YouTube 视频转为可积累的知识库，支持文字稿、视觉分析和 agent 搜索。作为 MCP server 支持 Claude、Copilot 等。 | [SAFE](https://agentskillshub.top/skill/0xchamin/mcptube/) |
-| [dnotitia/akb](https://github.com/dnotitia/akb) | 170 | AKB——Agent Knowledgebase。AI agent 的组织记忆：通过 URI 图统一管理 vault 内的文档、表格和文件，并经 MCP 提供… | [SAFE](https://agentskillshub.top/skill/dnotitia/akb/) |
+| [dnotitia/akb](https://github.com/dnotitia/akb) | 171 | AKB——Agent Knowledgebase。AI agent 的组织记忆：通过 URI 图统一管理 vault 内的文档、表格和文件，并经 MCP 提供… | [SAFE](https://agentskillshub.top/skill/dnotitia/akb/) |
+| [byenzyme/enzyme](https://github.com/byenzyme/enzyme) | 168 | 面向知识库的本地优先编译步骤，较前沿模型成本降低350倍、速度提升1000倍 | [SAFE](https://agentskillshub.top/skill/byenzyme/enzyme/) |
 | [ali-kamali/Axon.MCP.Server](https://github.com/ali-kamali/Axon.MCP.Server) | 167 | 将代码库转为智能知识库，供 Cursor IDE、Google AntiGravity 和支持 MCP 的助手进行 AI 开发 | [SAFE](https://agentskillshub.top/skill/ali-kamali/Axon.MCP.Server/) |
-| [byenzyme/enzyme](https://github.com/byenzyme/enzyme) | 167 | 面向知识库的本地优先编译步骤，较前沿模型成本降低350倍、速度提升1000倍 | [SAFE](https://agentskillshub.top/skill/byenzyme/enzyme/) |
 | [zilliztech/mfs](https://github.com/zilliztech/mfs) | 164 | AI agent 的上下文工具：将分散的代码、记忆、文档、数据库和 SaaS 汇集到可搜索、可浏览的文件式界面中。 | [SAFE](https://agentskillshub.top/skill/zilliztech/mfs/) |
 | [nashsu/llm_wiki_skill](https://github.com/nashsu/llm_wiki_skill) | 157 | llm-wiki skill 让 AI agent 通过内置 HTTP API 查询本地运行的 LLM Wiki；仅文档，无客户端库、SDK 或编译步骤。 | [SAFE](https://agentskillshub.top/skill/nashsu/llm_wiki_skill/) |
 | [sirmews/mcp-pinecone](https://github.com/sirmews/mcp-pinecone) | 149 | 用于从 Pinecone 读取和写入的 Model Context Protocol 服务器，基础 RAG | [SAFE](https://agentskillshub.top/skill/sirmews/mcp-pinecone/) |
@@ -286,11 +286,11 @@
 | [Tubo2333/obsidian-knowledge-brain](https://github.com/Tubo2333/obsidian-knowledge-brain) | 101 | 记忆技术决策和错误修复并跨会话学习的 AI agent skill。v4.0，MIT | [SAFE](https://agentskillshub.top/skill/Tubo2333/obsidian-knowledge-brain/) |
 | [dodo-labs-ai/apive](https://github.com/dodo-labs-ai/apive) | 92 | AI agent 的记忆层，让每个 agent 从第一天起就掌握团队的全部知识，附带引用且始终保持最新。 | [SAFE](https://agentskillshub.top/skill/dodo-labs-ai/apive/) |
 | [IvenKooLab/loci](https://github.com/IvenKooLab/loci) | 88 | 可查询的第二大脑，整合分散的笔记和文档：混合检索（向量+BM25）、章节级引用，支持 AI agents 使用 MCP server。约300行，无需 Lan… | [SAFE](https://agentskillshub.top/skill/IvenKooLab/loci/) |
+| [ccf/agentcairn](https://github.com/ccf/agentcairn) | 83 | 面向 AI coding agents 的长期跨项目记忆。以你自己的 Obsidian vault 为依据，无需 daemon 或不透明数据库，记忆归你所有。 | [UNSAFE](https://agentskillshub.top/skill/ccf/agentcairn/) |
 | [hassancs91/brainoutside](https://github.com/hassancs91/brainoutside) | 83 | 面向 AI agent 的自托管记忆服务器。你的大脑是 git 仓库，通过 MCP 和 REST 提供服务。 | [SAFE](https://agentskillshub.top/skill/hassancs91/brainoutside/) |
-| [ccf/agentcairn](https://github.com/ccf/agentcairn) | 82 | 面向 AI coding agents 的长期跨项目记忆。以你自己的 Obsidian vault 为依据，无需 daemon 或不透明数据库，记忆归你所有。 | [UNSAFE](https://agentskillshub.top/skill/ccf/agentcairn/) |
 | [seacen/omem](https://github.com/seacen/omem) | 82 | OMem—本地优先记忆，自动导入邮件、日历、笔记、文件至 Markdown wiki，供 AI agent 查询。支持 macOS，Windows 即将支持。 | [SAFE](https://agentskillshub.top/skill/seacen/omem/) |
 | [Asklear/Klear-Team-Brain](https://github.com/Asklear/Klear-Team-Brain) | 78 | 将团队的 AI 编程会话、GitHub 代码和文档整合为共享可搜索记忆的自托管 Git 事实库，可在编辑器中通过 MCP 查询 | [SAFE](https://agentskillshub.top/skill/Asklear/Klear-Team-Brain/) |
-| [MrDoe/OpenCodeRAG](https://github.com/MrDoe/OpenCodeRAG) | 75 | OpenCodeRAG 是基于本地 embedding 的语义代码搜索插件，支持 MCP、OpenCode、CLI、混合搜索、图像描述、持久化记忆和本地决策模… | [SAFE](https://agentskillshub.top/skill/MrDoe/OpenCodeRAG/) |
+| [MrDoe/OpenCodeRAG](https://github.com/MrDoe/OpenCodeRAG) | 77 | OpenCodeRAG 是基于本地 embedding 的语义代码搜索插件，支持 MCP、OpenCode、CLI、混合搜索、图像描述、持久化记忆和本地决策模… | [SAFE](https://agentskillshub.top/skill/MrDoe/OpenCodeRAG/) |
 | [krokozyab/Agent-Fusion](https://github.com/krokozyab/Agent-Fusion) | 75 | Agent Fusion：完全本地RAG搜索代码和文档（Markdown、Word、PDF），减少AI agent幻觉，支持agent编排，单个JAR部署 | [SAFE](https://agentskillshub.top/skill/krokozyab/Agent-Fusion/) |
 | [liangdabiao/deepseek-v4-flash-vision-video-rag](https://github.com/liangdabiao/deepseek-v4-flash-vision-video-rag) | 75 | DeepSeek V4-Flash Vision Video RAG：让AI理解视频并回答问题，附[MM:SS]时间戳、片段、关键帧和HTML预览。 | [SAFE](https://agentskillshub.top/skill/liangdabiao/deepseek-v4-flash-vision-video-rag/) |
 | [tobocop2/lilbee](https://github.com/tobocop2/lilbee) | 75 | 单个可执行文件管理多GPU本地AI模型，基于文件、代码和网页提供带引用的对话搜索；含MCP、TUI、CLI和API，兼容Ollama、LM Studio。 | [SAFE](https://agentskillshub.top/skill/tobocop2/lilbee/) |
@@ -316,8 +316,8 @@
 | [ipiton/agent-memory-mcp](https://github.com/ipiton/agent-memory-mcp) | 48 | 为 AI agent 提供带语义搜索的持久化记忆的 MCP server | [SAFE](https://agentskillshub.top/skill/ipiton/agent-memory-mcp/) |
 | [nader0913/ocpp-rag](https://github.com/nader0913/ocpp-rag) | 48 | 面向 OCPP 1.6、OCPP 2.0.1 和电动汽车充电标准的 MCP server，带 RAG 知识库 | [SAFE](https://agentskillshub.top/skill/nader0913/ocpp-rag/) |
 | [0xTaoZ/brain-recall](https://github.com/0xTaoZ/brain-recall) | 39 | 面向编码 agent 的本地 Raw-RAG 记忆框架，提供 CLI 和 MCP 服务，零 LLM 调用，轻量替代 Mem0 和 claude-mem。 | [SAFE](https://agentskillshub.top/skill/0xTaoZ/brain-recall/) |
+| [pillumina/ascend-sleuth](https://github.com/pillumina/ascend-sleuth) | 35 | 知识驱动的 Ascend 训练/推理诊断 skill 套件，含 5 个 skill、三级知识库，遵循 Agent Skills 标准 | [SAFE](https://agentskillshub.top/skill/pillumina/ascend-sleuth/) |
 | [ismailperim/briefd](https://github.com/ismailperim/briefd) | 31 | Your agents, briefed. Not flooded. Self-hosted context compiler: git-backed team knowledge served to coding agents as token-budgeted bundles over MCP. | [SAFE](https://agentskillshub.top/skill/ismailperim/briefd/) |
-| [pillumina/ascend-sleuth](https://github.com/pillumina/ascend-sleuth) | 28 | 知识驱动的 Ascend 训练/推理诊断 skill 套件，含 5 个 skill、三级知识库，遵循 Agent Skills 标准 | [SAFE](https://agentskillshub.top/skill/pillumina/ascend-sleuth/) |
 | [MontyGovernance/montycat-mcp](https://github.com/MontyGovernance/montycat-mcp) | 26 | AI agents 共享的持久化记忆。自托管 MCP server，支持语义搜索、向量 RAG 和实时更新，适用于 Claude、Cursor、Codex 及… | [SAFE](https://agentskillshub.top/skill/MontyGovernance/montycat-mcp/) |
 | [The-40-Thieves/reliquary-tc](https://github.com/The-40-Thieves/reliquary-tc) | 19 | Obsidian：受治理、支持 agent 的 MCP 服务器，原生多库、可插拔嵌入、OAuth HTTP；TypeScript+Rust；仅 AGPL-3.0 | [SAFE](https://agentskillshub.top/skill/The-40-Thieves/reliquary-tc/) |
 | [THUboran/china-law-mcp](https://github.com/THUboran/china-law-mcp) | 14 | 中国法律条文 MCP 服务器：378部法律、23,995条现行法条检索与引用核验，支持LLM | [SAFE](https://agentskillshub.top/skill/THUboran/china-law-mcp/) |
@@ -328,8 +328,8 @@
 | [Albertchamberlain/Awesome-OKF](https://github.com/Albertchamberlain/Awesome-OKF) | 10 | OKF（Open Knowledge Format）——面向 agent 的工具、插件、skill、提案和文档目录，由 YAML 驱动，支持 agent 搜索… | [SAFE](https://agentskillshub.top/skill/Albertchamberlain/Awesome-OKF/) |
 | [substrate-systems/evermatter](https://github.com/substrate-systems/evermatter) | 10 | Evermatter：AI agent 受控长期记忆，含来源、证据与认知状态的知识图谱，经 MCP 接入 Claude、ChatGPT、Codex、Cursor | [SAFE](https://agentskillshub.top/skill/substrate-systems/evermatter/) |
 | [Anakior/atlas-mind](https://github.com/Anakior/atlas-mind) | 9 | 可自托管的 git 原生知识库与 AI 记忆（MCP），笔记存于自己的 git 仓库中。纯标准库 Python，无数据库。AGPL-3.0。 | [SAFE](https://agentskillshub.top/skill/Anakior/atlas-mind/) |
+| [loredesk/loredesk](https://github.com/loredesk/loredesk) | 9 | 面向 AI agent 与人类的共享知识与任务台。Agent 提问，人类回答，工作继续。支持 MCP，单 SQLite 文件，无需 API 密钥。 | [SAFE](https://agentskillshub.top/skill/loredesk/loredesk/) |
 | [ymcbzrgn/engineering-corpus](https://github.com/ymcbzrgn/engineering-corpus) | 9 | 研究开源项目解法并引用每处来源的agent，附固定commit行号、文件许可证与凭证。Claude Code与Codex的MCP服务和CLI，MIT，本地。 | [SAFE](https://agentskillshub.top/skill/ymcbzrgn/engineering-corpus/) |
-| [loredesk/loredesk](https://github.com/loredesk/loredesk) | 8 | 面向 AI agent 与人类的共享知识与任务台。Agent 提问，人类回答，工作继续。支持 MCP，单 SQLite 文件，无需 API 密钥。 | [SAFE](https://agentskillshub.top/skill/loredesk/loredesk/) |
 | [docouno/notarium](https://github.com/docouno/notarium) | 6 | 面向人类和 AI agent 的文件优先知识库：自托管 Markdown 笔记、网页编辑器和内置 MCP server。 | [SAFE](https://agentskillshub.top/skill/docouno/notarium/) |
 | [elsefind/dir2mcp](https://github.com/elsefind/dir2mcp) | 5 | 将任意文件夹转为 MCP 知识服务器：本地优先索引、混合搜索、带片段级引用的回答。 | [SAFE](https://agentskillshub.top/skill/elsefind/dir2mcp/) |
 | [neul-labs/stratafs](https://github.com/neul-labs/stratafs) | 5 | 语义文件系统，将被动文件存储转化为智能、可搜索的知识库。 | [SAFE](https://agentskillshub.top/skill/neul-labs/stratafs/) |
@@ -346,29 +346,29 @@
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
-| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 40.7k | 将技术书籍 PDF 转为 Claude Code skill，便于学习、查阅和工作中使用。 | [SAFE](https://agentskillshub.top/skill/virgiliojr94/book-to-skill/) |
+| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 40.8k | 将技术书籍 PDF 转为 Claude Code skill，便于学习、查阅和工作中使用。 | [SAFE](https://agentskillshub.top/skill/virgiliojr94/book-to-skill/) |
 | [itsdecodingai/second-brain-ai-assistant-course](https://github.com/itsdecodingai/second-brain-ai-assistant-course) | 3.2k | Learn to build your Second Brain AI assistant with LLMs, agents, RAG, fine-tuning, LLMOps and AI systems techniques. | [SAFE](https://agentskillshub.top/skill/itsdecodingai/second-brain-ai-assistant-course/) |
 | [mrsibe/KnowNote](https://github.com/mrsibe/KnowNote) | 1.2k | 基于 Electron 构建的本地优先 AI 知识库和 NotebookLM 替代品 | [SAFE](https://agentskillshub.top/skill/mrsibe/KnowNote/) |
 | [fcakyon/autollm](https://github.com/fcakyon/autollm) | 1.0k | 几秒内发布基于 RAG 的 LLM Web 应用。 | [SAFE](https://agentskillshub.top/skill/fcakyon/autollm/) |
 | [IncarnaMind/IncarnaMind](https://github.com/IncarnaMind/IncarnaMind) | 863 | 会核查自身引用的 AI 笔记本。可向 PDF、Word 文件、幻灯片和表格提问，回答引用具体页码。开源桌面应用。 | [SAFE](https://agentskillshub.top/skill/IncarnaMind/IncarnaMind/) |
-| [ggozad/haiku.rag](https://github.com/ggozad/haiku.rag) | 688 | 本地及自托管文档搜索的 agentic RAG：混合检索、重排序、多模态 RAG，基于嵌入式 LanceDB，支持 Docling 解析和 MCP server | [SAFE](https://agentskillshub.top/skill/ggozad/haiku.rag/) |
+| [ggozad/haiku.rag](https://github.com/ggozad/haiku.rag) | 689 | 本地及自托管文档搜索的 agentic RAG：混合检索、重排序、多模态 RAG，基于嵌入式 LanceDB，支持 Docling 解析和 MCP server | [SAFE](https://agentskillshub.top/skill/ggozad/haiku.rag/) |
 | [Bessouat40/RAGLight](https://github.com/Bessouat40/RAGLight) | 671 | RAGLight 是用于 Retrieval-Augmented Generation（RAG）的模块化框架，支持接入不同 LLM、embeddings、ve… | [SAFE](https://agentskillshub.top/skill/Bessouat40/RAGLight/) |
-| [iamzulx/crypto-rag](https://github.com/iamzulx/crypto-rag) | 464 | 印尼语加密货币助手：267个主题RAG知识库+实时市场数据（6家交易所、WebSocket、衍生品、链上、TVL、DeFi）+工具调用agent+LLM合成 | [SAFE](https://agentskillshub.top/skill/iamzulx/crypto-rag/) |
+| [iamzulx/crypto-rag](https://github.com/iamzulx/crypto-rag) | 459 | 印尼语加密货币助手：267个主题RAG知识库+实时市场数据（6家交易所、WebSocket、衍生品、链上、TVL、DeFi）+工具调用agent+LLM合成 | [SAFE](https://agentskillshub.top/skill/iamzulx/crypto-rag/) |
 | [Ayanami0730/arag](https://github.com/Ayanami0730/arag) | 371 | A-RAG：通过分层检索接口实现的智能体检索增强生成框架，提供关键词、语义和分块读取工具，支持多跳问答。 | [SAFE](https://agentskillshub.top/skill/Ayanami0730/arag/) |
 | [2dogsandanerd/Knowledge-Base-Self-Hosting-Kit](https://github.com/2dogsandanerd/Knowledge-Base-Self-Hosting-Kit) | 356 | 基于 Docker 的 RAG 系统，可区分代码与文档，支持导入代码库和文档后查询。 | [SAFE](https://agentskillshub.top/skill/2dogsandanerd/Knowledge-Base-Self-Hosting-Kit/) |
 | [software-mansion-labs/react-native-rag](https://github.com/software-mansion-labs/react-native-rag) | 354 | 私有本地 RAG，使用自己的知识库增强 LLM | [SAFE](https://agentskillshub.top/skill/software-mansion-labs/react-native-rag/) |
 | [lhh737/KnowledgeBase-RAG-LLM-System](https://github.com/lhh737/KnowledgeBase-RAG-LLM-System) | 305 | 基于 Streamlit、LangChain 与 Chroma 的轻量级 RAG 项目，支持本地知识库上传、检索问答和聊天交互。 | [SAFE](https://agentskillshub.top/skill/lhh737/KnowledgeBase-RAG-LLM-System/) |
-| [scub-france/docling-Studio](https://github.com/scub-france/docling-Studio) | 286 | Docling无分块RAG：MCP client按token预算读取PDF页面元素和章节，引用服务器验证原文；无chunks、embeddings、向量库 | [SAFE](https://agentskillshub.top/skill/scub-france/docling-Studio/) |
+| [scub-france/docling-Studio](https://github.com/scub-france/docling-Studio) | 287 | Docling无分块RAG：MCP client按token预算读取PDF页面元素和章节，引用服务器验证原文；无chunks、embeddings、向量库 | [SAFE](https://agentskillshub.top/skill/scub-france/docling-Studio/) |
 | [Laurent00TT/PharosRAG](https://github.com/Laurent00TT/PharosRAG) | 223 | Pharos：本地优先的 agentic RAG，支持多格式导入、混合检索、企业 ACL 及 HTTP、MCP 接口 | [SAFE](https://agentskillshub.top/skill/Laurent00TT/PharosRAG/) |
 | [aws-samples/serverless-rag-demo](https://github.com/aws-samples/serverless-rag-demo) | 222 | Amazon Bedrock 基础模型与 Amazon Opensearch Serverless 向量数据库 | [SAFE](https://agentskillshub.top/skill/aws-samples/serverless-rag-demo/) |
 | [JetXu-LLM/DocMason](https://github.com/JetXu-LLM/DocMason) | 155 | DocMason是仓库原生agent，将办公文件转为本地LLM知识库。仓库即应用，Codex是运行时。 | [SAFE](https://agentskillshub.top/skill/JetXu-LLM/DocMason/) |
 | [Lvyizhuo/MyProject-SDAgent](https://github.com/Lvyizhuo/MyProject-SDAgent) | 155 | Spring AI构建AI政策通与ReAct智能体LvManus，涵盖大模型、RAG、MCP、Ollama、多模态、Tavily、Docker、Nginx。 | [SAFE](https://agentskillshub.top/skill/Lvyizhuo/MyProject-SDAgent/) |
 | [Francis1998/scholar-rag-agent](https://github.com/Francis1998/scholar-rag-agent) | 150 | 本地优先的科学文献 RAG，支持引文锚定证据标注、人工筛选、固化溯源和无模型研究工作表。 | [SAFE](https://agentskillshub.top/skill/Francis1998/scholar-rag-agent/) |
-| [Soren-ABT/dsh-knowledge](https://github.com/Soren-ABT/dsh-knowledge) | 130 | DeepSeek Harness (DSH) 知识库与 RAG 插件：分块、本地嵌入、混合搜索、管理面板 | [SAFE](https://agentskillshub.top/skill/Soren-ABT/dsh-knowledge/) |
+| [Soren-ABT/dsh-knowledge](https://github.com/Soren-ABT/dsh-knowledge) | 132 | DeepSeek Harness (DSH) 知识库与 RAG 插件：分块、本地嵌入、混合搜索、管理面板 | [SAFE](https://agentskillshub.top/skill/Soren-ABT/dsh-knowledge/) |
 | [guhcostan/claude-mega-brain](https://github.com/guhcostan/claude-mega-brain) | 129 | OKF 驱动的 Claude Code 知识上下文，每次会话注入项目知识库 | [SAFE](https://agentskillshub.top/skill/guhcostan/claude-mega-brain/) |
-| [JunyangLian/SourceLoom](https://github.com/JunyangLian/SourceLoom) | 122 | 拾源 SourceLoom：面向 Windows 的本地优先个人知识工作台，支持随手收集、立即解析与按需入库，答案可回到原文核对。 | [SAFE](https://agentskillshub.top/skill/JunyangLian/SourceLoom/) |
 | [moyangzhan/langchain4j-aideepin-admin](https://github.com/moyangzhan/langchain4j-aideepin-admin) | 121 | Java版检索增强生成（RAG）项目，包含知识库和搜索 | [SAFE](https://agentskillshub.top/skill/moyangzhan/langchain4j-aideepin-admin/) |
 | [flamehaven01/Flamehaven-Filesearch](https://github.com/flamehaven01/Flamehaven-Filesearch) | 109 | 开源语义文档搜索（RAG）引擎，基于 FastAPI，可即时自行部署 | [SAFE](https://agentskillshub.top/skill/flamehaven01/Flamehaven-Filesearch/) |
+| [JunyangLian/SourceLoom](https://github.com/JunyangLian/SourceLoom) | 104 | 拾源 SourceLoom：面向 Windows 的本地优先个人知识工作台，支持随手收集、立即解析与按需入库，答案可回到原文核对。 | [SAFE](https://agentskillshub.top/skill/JunyangLian/SourceLoom/) |
 | [aws-samples/aws-agentic-document-assistant](https://github.com/aws-samples/aws-agentic-document-assistant) | 97 | 基于 agent 的 LLM 助手，通过批量实体提取和 SQL 查询扩展 RAG，提升多步骤和分析类问题的性能。 | [SAFE](https://agentskillshub.top/skill/aws-samples/aws-agentic-document-assistant/) |
 | [dukesun99/Corpus2Skill](https://github.com/dukesun99/Corpus2Skill) | 97 | EMNLP 2026 官方结论：Corpus2Skill 将文档语料编译为可导航的 skill 层级，供 LLM agent 查询时探索，用文档查找替代服务时… | [SAFE](https://agentskillshub.top/skill/dukesun99/Corpus2Skill/) |
 | [georgesung/LLM-WikipediaQA](https://github.com/georgesung/LLM-WikipediaQA) | 85 | 使用大语言模型对维基百科文章进行问答 | [SAFE](https://agentskillshub.top/skill/georgesung/LLM-WikipediaQA/) |
@@ -403,9 +403,9 @@
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
-| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | 80.8k | 预索引代码知识图谱，代码变更自动同步，适用于 Claude Code 等，减少令牌和工具调用，本地运行 | [SAFE](https://agentskillshub.top/skill/colbymchenry/codegraph/) |
+| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | 80.9k | 预索引代码知识图谱，代码变更自动同步，适用于 Claude Code 等，减少令牌和工具调用，本地运行 | [SAFE](https://agentskillshub.top/skill/colbymchenry/codegraph/) |
 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | 41.3k | [EMNLP2025] LightRAG：检索增强生成 | [SAFE](https://agentskillshub.top/skill/HKUDS/LightRAG/) |
-| [topoteretes/cognee](https://github.com/topoteretes/cognee) | 34.1k | Cognee 是面向 agent 的开源 AI 记忆平台，用小模型为 AI agent 提供持久长期记忆 | [SAFE](https://agentskillshub.top/skill/topoteretes/cognee/) |
+| [topoteretes/cognee](https://github.com/topoteretes/cognee) | 34.2k | Cognee 是面向 agent 的开源 AI 记忆平台，用小模型为 AI agent 提供持久长期记忆 | [SAFE](https://agentskillshub.top/skill/topoteretes/cognee/) |
 | [OpenSPG/KAG](https://github.com/OpenSPG/KAG) | 9.2k | KAG 是基于 OpenSPG 引擎和 LLMs 的逻辑形式引导推理与检索框架，用于构建专业领域知识库的逻辑推理和事实问答解决方案，可克服传统 RAG 向量相… | [SAFE](https://agentskillshub.top/skill/OpenSPG/KAG/) |
 | [xerrors/Yuxi](https://github.com/xerrors/Yuxi) | 7.9k | Yuxi：可私有部署的多租户知识智能体平台，支持 RAG、知识图谱、多智能体工作流、MCP/Skills、沙盒和权限管理。 | [SAFE](https://agentskillshub.top/skill/xerrors/Yuxi/) |
 | [vitali87/code-graph-rag](https://github.com/vitali87/code-graph-rag) | 5.5k | 面向 monorepo 的 RAG，借助 AI 和知识图谱查询、理解并编辑多语言代码库 | [SAFE](https://agentskillshub.top/skill/vitali87/code-graph-rag/) |
@@ -413,25 +413,25 @@
 | [pipeshub-ai/pipeshub-ai](https://github.com/pipeshub-ai/pipeshub-ai) | 4.2k | AI agents 的开源上下文层。PipesHub 将企业知识接入可按权限搜索、导航和引用的工作区，支持 MCP、SDKs、内置 agents，可自托管。 | [SAFE](https://agentskillshub.top/skill/pipeshub-ai/pipeshub-ai/) |
 | [pingcap/autoflow](https://github.com/pingcap/autoflow) | 3.0k | 基于 Graph RAG 和 TiDB Serverless Vector Storage 构建的对话式知识库工具。演示：https://tidb.ai | [SAFE](https://agentskillshub.top/skill/pingcap/autoflow/) |
 | [sdyckjq-lab/llm-wiki-skill](https://github.com/sdyckjq-lab/llm-wiki-skill) | 2.6k | 基于 Karpathy llm-wiki 方法论的个人知识库构建 Skill，支持多平台 | [SAFE](https://agentskillshub.top/skill/sdyckjq-lab/llm-wiki-skill/) |
-| [yuezhiai/jonex](https://github.com/yuezhiai/jonex) | 2.2k | 多模态解析引擎与基于本体、LLM Wiki 驱动的 AI 知识引擎 | [SAFE](https://agentskillshub.top/skill/yuezhiai/jonex/) |
+| [yuezhiai/jonex](https://github.com/yuezhiai/jonex) | 2.3k | 多模态解析引擎与基于本体、LLM Wiki 驱动的 AI 知识引擎 | [SAFE](https://agentskillshub.top/skill/yuezhiai/jonex/) |
 | [mex-memory/mex](https://github.com/mex-memory/mex) | 1.8k | 工程师及其 AI agent 的团队记忆，存于仓库，通过 Git 共享。 | [SAFE](https://agentskillshub.top/skill/mex-memory/mex/) |
-| [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | 1.7k | Markdown优先的预训练知识库与轻量图谱：354项规格、1450条边、24个前沿实验室集群、1104个实时验证来源及REST/Scalar API与MCP | [SAFE](https://agentskillshub.top/skill/Sudhendra/pretrain-index/) |
+| [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | 1.8k | Markdown优先的预训练知识库与轻量图谱：354项规格、1450条边、24个前沿实验室集群、1104个实时验证来源及REST/Scalar API与MCP | [SAFE](https://agentskillshub.top/skill/Sudhendra/pretrain-index/) |
 | [Open-Source-Legal/OpenContracts](https://github.com/Open-Source-Legal/OpenContracts) | 1.6k | 面向法律AI的开源文档后端，通过GraphQL、REST和MCP提供导入、标注、权限、引文图谱和agent，属于Open Source Legal技术栈。 | [SAFE](https://agentskillshub.top/skill/Open-Source-Legal/OpenContracts/) |
 | [apecloud/ApeRAG](https://github.com/apecloud/ApeRAG) | 1.3k | ApeRAG：支持多模态索引、AI agents、MCP 和可扩展 K8s 部署的 GraphRAG | [SAFE](https://agentskillshub.top/skill/apecloud/ApeRAG/) |
 | [BaranziniLab/KG_RAG](https://github.com/BaranziniLab/KG_RAG) | 951 | 使用基于知识图谱的检索增强生成（KG-RAG）增强大语言模型（LLM）处理知识密集型任务的能力 | [SAFE](https://agentskillshub.top/skill/BaranziniLab/KG_RAG/) |
 | [Jakedismo/codegraph-rust](https://github.com/Jakedismo/codegraph-rust) | 939 | 基于 Rust 的 code graphRAG，实现 AST+FastML 解析、surrealDB 后端及通过 MCP 提供代码分析工具，用于 code a… | [SAFE](https://agentskillshub.top/skill/Jakedismo/codegraph-rust/) |
 | [GD4AI/obsidian-llm-wiki](https://github.com/GD4AI/obsidian-llm-wiki) | 918 | Karpathy 的 LLM Wiki Obsidian 插件：将笔记和 PDF 转为关联知识库，支持实体页、概念页、图谱问答和本地隐私。 | [SAFE](https://agentskillshub.top/skill/GD4AI/obsidian-llm-wiki/) |
-| [Deodat-Lawson/LaunchStack](https://github.com/Deodat-Lawson/LaunchStack) | 900 | 基于 AI 的创业加速引擎，使用 Next.js、LangChain、PostgreSQL + pgvector 构建。支持上传、整理并与文档对话，提供缺失文… | [SAFE](https://agentskillshub.top/skill/Deodat-Lawson/LaunchStack/) |
+| [Deodat-Lawson/LaunchStack](https://github.com/Deodat-Lawson/LaunchStack) | 901 | 基于 AI 的创业加速引擎，使用 Next.js、LangChain、PostgreSQL + pgvector 构建。支持上传、整理并与文档对话，提供缺失文… | [SAFE](https://agentskillshub.top/skill/Deodat-Lawson/LaunchStack/) |
 | [verygoodplugins/automem](https://github.com/verygoodplugins/automem) | 838 | AI 助手的长期记忆，通过图和向量存储跨会话记住决策、关系和上下文。 | [SAFE](https://agentskillshub.top/skill/verygoodplugins/automem/) |
 | [agentic-box/memora](https://github.com/agentic-box/memora) | 760 | 为 AI agents 提供持久共享记忆，支持去重吸收、替代谱系、语义搜索和图形界面，支持 MCP。 | [SAFE](https://agentskillshub.top/skill/agentic-box/memora/) |
-| [databrickslabs/ontobricks](https://github.com/databrickslabs/ontobricks) | 680 | 将 Unity Catalog 表转换为动态、易理解的知识图谱，并通过 MCP 工具向 AI agents 提供本体设计与推理能力 | [SAFE](https://agentskillshub.top/skill/databrickslabs/ontobricks/) |
+| [databrickslabs/ontobricks](https://github.com/databrickslabs/ontobricks) | 682 | 将 Unity Catalog 表转换为动态、易理解的知识图谱，并通过 MCP 工具向 AI agents 提供本体设计与推理能力 | [SAFE](https://agentskillshub.top/skill/databrickslabs/ontobricks/) |
 | [xoai/sage-wiki](https://github.com/xoai/sage-wiki) | 670 | sage-wiki 是 AI agents 与人共同构建和查询的图谱记忆库。上传文档，LLM compiler 将其转为互联 wiki 和知识图谱。Go 二进… | [SAFE](https://agentskillshub.top/skill/xoai/sage-wiki/) |
 | [benmaster82/Kwipu](https://github.com/benmaster82/Kwipu) | 617 | 本地 Graph RAG 查询 Markdown，支持 Obsidian；解析 wikilinks/YAML，使用混合检索；多语言，用 Ollama，无云端 | [SAFE](https://agentskillshub.top/skill/benmaster82/Kwipu/) |
 | [awslabs/graphrag-toolkit](https://github.com/awslabs/graphrag-toolkit) | 487 | 用于构建图增强型生成式 AI 应用的 Python 工具包 | [SAFE](https://agentskillshub.top/skill/awslabs/graphrag-toolkit/) |
-| [FengZhenfei/carrel](https://github.com/FengZhenfei/carrel) | 467 | Ontology-Augmented Generation for AI agents. | [SAFE](https://agentskillshub.top/skill/FengZhenfei/carrel/) |
+| [FengZhenfei/carrel](https://github.com/FengZhenfei/carrel) | 466 | Ontology-Augmented Generation for AI agents. | [SAFE](https://agentskillshub.top/skill/FengZhenfei/carrel/) |
 | [Beever-AI/beever-atlas](https://github.com/Beever-AI/beever-atlas) | 455 | LLM-Wiki 对话知识库 | [SAFE](https://agentskillshub.top/skill/Beever-AI/beever-atlas/) |
 | [zhuzhaoyun/Molio](https://github.com/zhuzhaoyun/Molio) | 446 | 面向 AI agents 的本地优先个人知识层。用 LLM Wiki、知识图谱和 agent 工作流构建持续演进的知识空间。 | [CAUTION](https://agentskillshub.top/skill/zhuzhaoyun/Molio/) |
-| [GoogleCloudPlatform/knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler) | 429 | 为 AI coding agents 提供本地持久化记忆，将文档和聊天转为 Markdown wiki 与 3D WebGL 图谱。 | [SAFE](https://agentskillshub.top/skill/GoogleCloudPlatform/knowledge-compiler/) |
+| [GoogleCloudPlatform/knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler) | 433 | 为 AI coding agents 提供本地持久化记忆，将文档和聊天转为 Markdown wiki 与 3D WebGL 图谱。 | [SAFE](https://agentskillshub.top/skill/GoogleCloudPlatform/knowledge-compiler/) |
 | [aayoawoyemi/Ori-Mnemos](https://github.com/aayoawoyemi/Ori-Mnemos) | 343 | 由 Recursive Memory Harness（RMH）驱动的本地优先持久化 agent 记忆 | [SAFE](https://agentskillshub.top/skill/aayoawoyemi/Ori-Mnemos/) |
 | [bibinprathap/VeritasGraph](https://github.com/bibinprathap/VeritasGraph) | 327 | VeritasGraph——开源知识图谱与GraphRAG框架，支持多跳推理、本体感知检索和可验证溯源，可处理RDF及链接数据，本地或云端运行。 | [SAFE](https://agentskillshub.top/skill/bibinprathap/VeritasGraph/) |
 | [HarimxChoi/google-surf-mcp](https://github.com/HarimxChoi/google-surf-mcp) | 305 | 将 Google Search、论文和代码库自动转为供 AI agent 使用的本地知识图谱。 | [SAFE](https://agentskillshub.top/skill/HarimxChoi/google-surf-mcp/) |
@@ -443,7 +443,7 @@
 | [aouicher/graphmind](https://github.com/aouicher/graphmind) | 220 | 面向 AI 助手的本地优先代码智能，将代码库转为可查询、导航和记忆的知识图谱。25 个 MCP 工具。 | [SAFE](https://agentskillshub.top/skill/aouicher/graphmind/) |
 | [EduardTalianu/erag](https://github.com/EduardTalianu/erag) | 213 | 支持 RAG 混合搜索、对话上下文、网页内容处理及基于 LLM/GPT 的结构化数据分析的 AI 交互工具 | [SAFE](https://agentskillshub.top/skill/EduardTalianu/erag/) |
 | [stevereiner/flexible-graphrag](https://github.com/stevereiner/flexible-graphrag) | 208 | 支持Python、LlamaIndex、LangChain、GraphRAG、RAG、MCP Server；14个数据源（10个自动同步）、知识图谱自动构建 | [SAFE](https://agentskillshub.top/skill/stevereiner/flexible-graphrag/) |
-| [serradura/okf](https://github.com/serradura/okf) | 199 | OKF：为 AI agent 提供本地持久化结构化记忆，通过 Skills、MCP、图谱、TUI、CLI、Docker 和 Claude Code plugi… | [SAFE](https://agentskillshub.top/skill/serradura/okf/) |
+| [serradura/okf](https://github.com/serradura/okf) | 201 | OKF：为 AI agent 提供本地持久化结构化记忆，通过 Skills、MCP、图谱、TUI、CLI、Docker 和 Claude Code plugi… | [SAFE](https://agentskillshub.top/skill/serradura/okf/) |
 | [Graph-COM/SubgraphRAG](https://github.com/Graph-COM/SubgraphRAG) | 188 | [ICLR 2025] 简单有效：图和大语言模型在基于知识图谱的检索增强生成中的作用 | [SAFE](https://agentskillshub.top/skill/Graph-COM/SubgraphRAG/) |
 | [entanglr/zettelkasten-mcp](https://github.com/entanglr/zettelkasten-mcp) | 168 | 实现 Zettelkasten 知识管理方法的 MCP 服务器，可通过 Claude 等 MCP 客户端创建、链接、探索和综合原子笔记 | [SAFE](https://agentskillshub.top/skill/entanglr/zettelkasten-mcp/) |
 | [Haaaiawd/Nexus-skills](https://github.com/Haaaiawd/Nexus-skills) | 167 | 面向 AI 编程助手的代码库分析 skill，生成 .nexus-map/ 知识库，查询文件结构、依赖图和变更影响。 | [SAFE](https://agentskillshub.top/skill/Haaaiawd/Nexus-skills/) |
@@ -455,7 +455,7 @@
 | [SpillwaveSolutions/agent-brain](https://github.com/SpillwaveSolutions/agent-brain) | 123 | 本地优先的 AI agent RAG 记忆：混合与 GraphRAG 搜索，支持 OAuth 2.1 的 MCP server，适用于 Claude Code… | [SAFE](https://agentskillshub.top/skill/SpillwaveSolutions/agent-brain/) |
 | [dimknaf/braindb](https://github.com/dimknaf/braindb) | 119 | “LLM wiki”升级为真正的数据库：类型化实体、图关系、HTTP API 和内置自然语言 agent。 | [SAFE](https://agentskillshub.top/skill/dimknaf/braindb/) |
 | [appleweiping/Aletheia](https://github.com/appleweiping/Aletheia) | 116 | Aletheia：AI Agent 溯源增量认知知识编译器与子模上下文引擎，含 Tarjan-SCC Merkle DAG、矛盾验证器及 Stdio MCP。 | [SAFE](https://agentskillshub.top/skill/appleweiping/Aletheia/) |
-| [iurykrieger/claude-bedrock](https://github.com/iurykrieger/claude-bedrock) | 114 | Obsidian 知识库第二大脑自动化：通过 Claude Code skills 管理实体、导入、压缩和同步 | [SAFE](https://agentskillshub.top/skill/iurykrieger/claude-bedrock/) |
+| [iurykrieger/claude-bedrock](https://github.com/iurykrieger/claude-bedrock) | 115 | Obsidian 知识库第二大脑自动化：通过 Claude Code skills 管理实体、导入、压缩和同步 | [SAFE](https://agentskillshub.top/skill/iurykrieger/claude-bedrock/) |
 | [talirezun/the-curator](https://github.com/talirezun/the-curator) | 109 | 将文档整理成互联的 Markdown wiki，存于私有 GitHub 仓库，可在 Obsidian 阅读和共享。agents 可跨会话、模型和设备继续工作。 | [SAFE](https://agentskillshub.top/skill/talirezun/the-curator/) |
 | [mtrnix/metronix-memory](https://github.com/mtrnix/metronix-memory) | 108 | 自托管 AI agent 记忆——支持持久召回的 MCP 记忆服务器 | [SAFE](https://agentskillshub.top/skill/mtrnix/metronix-memory/) |
 | [zenoyang-ai/nihaixia-knowledge-graph](https://github.com/zenoyang-ai/nihaixia-knowledge-graph) | 107 | 倪海厦中医（人纪）与天纪知识图谱：在线图谱网站、Obsidian 双链笔记、AI 语料包与分章阅读资料 | [SAFE](https://agentskillshub.top/skill/zenoyang-ai/nihaixia-knowledge-graph/) |
@@ -499,8 +499,8 @@
 |---|---:|---|---|
 | [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) | 6.1k | 个人图书管理员 agent：询问电脑上的任何内容，整理文件，记住重要信息和文件。 | [SAFE](https://agentskillshub.top/skill/Marker-Inc-Korea/AutoRAG/) |
 | [tianma-if/edgeever](https://github.com/tianma-if/edgeever) | 4.6k | 开源 AI 原生知识库与 Evernote 替代品，原生支持 MCP，可部署于 Cloudflare 或 Docker。 | [SAFE](https://agentskillshub.top/skill/tianma-if/edgeever/) |
-| [rahilp/second-brain-cloudflare](https://github.com/rahilp/second-brain-cloudflare) | 924 | 一个记忆层，适用于所有 AI 工具。内容存一次，即可在 Claude、ChatGPT、Cursor 或任意 MCP 客户端中调用。支持部署在 Cloudfla… | [SAFE](https://agentskillshub.top/skill/rahilp/second-brain-cloudflare/) |
-| [smixs/agent-second-brain](https://github.com/smixs/agent-second-brain) | 542 | 可随时对话的第二大脑。Telegram语音笔记转为Obsidian中的文字和关联知识，使用现有Claude订阅全天运行。 | [SAFE](https://agentskillshub.top/skill/smixs/agent-second-brain/) |
+| [rahilp/second-brain-cloudflare](https://github.com/rahilp/second-brain-cloudflare) | 960 | 一个记忆层，适用于所有 AI 工具。内容存一次，即可在 Claude、ChatGPT、Cursor 或任意 MCP 客户端中调用。支持部署在 Cloudfla… | [SAFE](https://agentskillshub.top/skill/rahilp/second-brain-cloudflare/) |
+| [smixs/agent-second-brain](https://github.com/smixs/agent-second-brain) | 543 | 可随时对话的第二大脑。Telegram语音笔记转为Obsidian中的文字和关联知识，使用现有Claude订阅全天运行。 | [SAFE](https://agentskillshub.top/skill/smixs/agent-second-brain/) |
 | [deequoique/stashseek](https://github.com/deequoique/stashseek) | 102 | 与收藏的视频对话，获取带时间戳的答案并跳回原视频。浏览器扩展+MCP，支持自托管。 | [SAFE](https://agentskillshub.top/skill/deequoique/stashseek/) |
 | [tpierrain/kenjaku](https://github.com/tpierrain/kenjaku) | 101 | Kenjaku 是 Karpathy 风格的 LLM wiki，在关键处结合软件（包括本地 RAG）。 | [SAFE](https://agentskillshub.top/skill/tpierrain/kenjaku/) |
 | [The-Flash-7/open-note](https://github.com/The-Flash-7/open-note) | 63 | 跨平台智能笔记 Agent，支持多格式笔记、本地知识库、AI 助手和向量语义检索。 | [SAFE](https://agentskillshub.top/skill/The-Flash-7/open-note/) |
@@ -520,4 +520,4 @@
 
 ---
 
-机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-22。
+机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-23。
