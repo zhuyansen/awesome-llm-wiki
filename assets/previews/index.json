@@ -299,6 +299,16 @@
   "file": "n4wmachine__creator-distill.jpg",
   "still": "n4wmachine__creator-distill.jpg"
  },
+ "romiluz13/Hybrid-Search-RAG": {
+  "repo": "romiluz13/Hybrid-Search-RAG",
+  "url": "https://raw.githubusercontent.com/romiluz13/Hybrid-Search-RAG/HEAD/docs/page.png",
+  "alt": "The web page: an answer with highlighted citations next to its sources",
+  "score": -0.15,
+  "type": "image/png",
+  "bytes": 93249,
+  "file": "romiluz13__Hybrid-Search-RAG.jpg",
+  "still": "romiluz13__Hybrid-Search-RAG.jpg"
+ },
  "scub-france/docling-Studio": {
   "repo": "scub-france/docling-Studio",
   "url": "https://raw.githubusercontent.com/scub-france/docling-Studio/HEAD/docs/screenshots/mcp-demo.gif",
