@@ -69,6 +69,16 @@
   "file": "JinghaoZhao__podlocal.jpg",
   "still": "JinghaoZhao__podlocal.jpg"
  },
+ "KrisWuli006/k-graph-saas": {
+  "repo": "KrisWuli006/k-graph-saas",
+  "url": "https://raw.githubusercontent.com/KrisWuli006/k-graph-saas/HEAD/docs/public/showcase/results.png",
+  "alt": "k-graph-saas · 逐题评估结果",
+  "score": 1.1,
+  "type": "image/png",
+  "bytes": 286873,
+  "file": "KrisWuli006__k-graph-saas.jpg",
+  "still": "KrisWuli006__k-graph-saas.jpg"
+ },
  "Marker-Inc-Korea/AutoRAG": {
   "repo": "Marker-Inc-Korea/AutoRAG",
   "url": "https://raw.githubusercontent.com/Marker-Inc-Korea/AutoRAG/HEAD/assets/autorag-agent-social-preview.png",
@@ -98,6 +108,16 @@
   "bytes": 9762418,
   "file": "Open-Source-Legal__OpenContracts.gif",
   "still": "Open-Source-Legal__OpenContracts.jpg"
+ },
+ "Real-WangLe/dsh-WikiBrain": {
+  "repo": "Real-WangLe/dsh-WikiBrain",
+  "url": "https://raw.githubusercontent.com/Real-WangLe/dsh-WikiBrain/HEAD/docs/screenshots/02-ask.png",
+  "alt": "带引用的 AI 问答",
+  "score": -0.35,
+  "type": "image/png",
+  "bytes": 323491,
+  "file": "Real-WangLe__dsh-WikiBrain.jpg",
+  "still": "Real-WangLe__dsh-WikiBrain.jpg"
  },
  "StanislavV01/pdfctx": {
   "repo": "StanislavV01/pdfctx",
