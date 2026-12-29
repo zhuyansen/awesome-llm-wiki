@@ -269,6 +269,16 @@
   "file": "ismailperim__briefd.gif",
   "still": "ismailperim__briefd.jpg"
  },
+ "krouter-memory/KRouter": {
+  "repo": "krouter-memory/KRouter",
+  "url": "https://raw.githubusercontent.com/krouter-memory/KRouter/HEAD/docs/img/demo.gif",
+  "alt": "KRouter v3.4.1 demo — write & supersede, cite & refuse, plain Markdown",
+  "score": 4.85,
+  "type": "image/gif",
+  "bytes": 1420341,
+  "file": "krouter-memory__KRouter.gif",
+  "still": "krouter-memory__KRouter.jpg"
+ },
  "lemoncloud-io/doki": {
   "repo": "lemoncloud-io/doki",
   "url": "https://raw.githubusercontent.com/lemoncloud-io/doki/HEAD/docs/assets/viewer-read-light.webp",

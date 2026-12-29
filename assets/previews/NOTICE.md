@@ -26,6 +26,7 @@ authors and stay under the license of the project they come from. To have one re
 | `ismailperim__briefd.gif` | [ismailperim/briefd](https://github.com/ismailperim/briefd) | Apache-2.0 | [source](https://raw.githubusercontent.com/ismailperim/briefd/HEAD/docs/assets/briefd-demo.gif) |
 | `JinghaoZhao__podlocal.jpg` | [JinghaoZhao/podlocal](https://github.com/JinghaoZhao/podlocal) | MIT | [source](https://raw.githubusercontent.com/JinghaoZhao/podlocal/HEAD/assets/social-preview.png) |
 | `KrisWuli006__k-graph-saas.jpg` | [KrisWuli006/k-graph-saas](https://github.com/KrisWuli006/k-graph-saas) | MIT | [source](https://raw.githubusercontent.com/KrisWuli006/k-graph-saas/HEAD/docs/public/showcase/results.png) |
+| `krouter-memory__KRouter.gif` | [krouter-memory/KRouter](https://github.com/krouter-memory/KRouter) | MIT | [source](https://raw.githubusercontent.com/krouter-memory/KRouter/HEAD/docs/img/demo.gif) |
 | `lemoncloud-io__doki.jpg` | [lemoncloud-io/doki](https://github.com/lemoncloud-io/doki) | MIT | [source](https://raw.githubusercontent.com/lemoncloud-io/doki/HEAD/docs/assets/viewer-read-light.webp) |
 | `loredesk__loredesk.gif` | [loredesk/loredesk](https://github.com/loredesk/loredesk) | MIT | [source](https://raw.githubusercontent.com/loredesk/loredesk/HEAD/docs/demo.gif) |
 | `Marker-Inc-Korea__AutoRAG.jpg` | [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) | Apache-2.0 | [source](https://raw.githubusercontent.com/Marker-Inc-Korea/AutoRAG/HEAD/assets/autorag-agent-social-preview.png) |
