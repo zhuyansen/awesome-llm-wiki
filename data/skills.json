@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "source": "https://agentskillshub.top/best/knowledge-base/",
  "kinds": [
   {
@@ -43,7 +43,7 @@
   {
    "repo_full_name": "volcengine/OpenViking",
    "path": null,
-   "stars": 44338,
+   "stars": 44358,
    "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -53,7 +53,7 @@
   {
    "repo_full_name": "nashsu/llm_wiki",
    "path": null,
-   "stars": 22559,
+   "stars": 22572,
    "description": "LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base — automatically. Instead of traditional RAG (retrieve-and-answer from scratch every time), the LLM incrementally builds and maintains a persistent wiki from your sources。",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -63,7 +63,7 @@
   {
    "repo_full_name": "AsyncFuncAI/deepwiki-open",
    "path": null,
-   "stars": 18693,
+   "stars": 18692,
    "description": "Open Source DeepWiki: AI-Powered Wiki Generator for GitHub/Gitlab/Bitbucket Repositories. Join the discord: https://discord.gg/gMwThUMeme",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -73,7 +73,7 @@
   {
    "repo_full_name": "langchain-ai/openwiki",
    "path": null,
-   "stars": 18516,
+   "stars": 18517,
    "description": "OpenWiki is a CLI that writes and maintains agent documentation for your codebase.",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -83,7 +83,7 @@
   {
    "repo_full_name": "AgriciDaniel/claude-obsidian",
    "path": null,
-   "stars": 17424,
+   "stars": 17432,
    "description": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pattern.",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -93,7 +93,7 @@
   {
    "repo_full_name": "eugeniughelbur/obsidian-second-brain",
    "path": null,
-   "stars": 5832,
+   "stars": 5836,
    "description": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 53 commands: semantic search, self-rewriting notes, key-less research, scheduled agents.",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -103,7 +103,7 @@
   {
    "repo_full_name": "inkeep/openknowledge",
    "path": null,
-   "stars": 5073,
+   "stars": 5077,
    "description": "Beautiful, AI-native markdown IDE and LLM wiki",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -113,7 +113,7 @@
   {
    "repo_full_name": "Ar9av/obsidian-wiki",
    "path": null,
-   "stars": 4212,
+   "stars": 4222,
    "description": "Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -123,7 +123,7 @@
   {
    "repo_full_name": "agentscope-ai/ReMe",
    "path": null,
-   "stars": 3978,
+   "stars": 3980,
    "description": "ReMe: Memory Management Kit for Agents - Remember Me, Refine Me.",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -133,7 +133,7 @@
   {
    "repo_full_name": "SamurAIGPT/llm-wiki-agent",
    "path": null,
-   "stars": 3818,
+   "stars": 3820,
    "description": "A personal knowledge base that builds and maintains itself. Drop in sources — Claude (or Codex/Gemini) reads them, extracts knowledge, and maintains a persistent interlinked wiki. Works with Claude Code, Codex, OpenCode, Gemini CLI. No API key needed.",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -143,7 +143,7 @@
   {
    "repo_full_name": "agenticnotetaking/arscontexta",
    "path": null,
-   "stars": 3541,
+   "stars": 3542,
    "description": "Claude Code plugin that generates individualized knowledge systems from conversation. You describe how you think and work, have a conversation and get a complete second brain as markdown files you own.",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -153,7 +153,7 @@
   {
    "repo_full_name": "Astro-Han/karpathy-llm-wiki",
    "path": null,
-   "stars": 3004,
+   "stars": 3007,
    "description": "Agent Skills-compatible LLM wiki for Claude Code, Cursor, and Codex. Build a Karpathy-style knowledge base from raw sources, citations, and linting.",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -161,19 +161,9 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "atomicstrata/llm-wiki-compiler",
-   "path": null,
-   "stars": 2361,
-   "description": "The knowledge compiler. Raw sources in, interlinked wiki out. Inspired by Karpathy's LLM Wiki pattern.",
-   "kind": "llm_wiki",
-   "security_grade": "safe",
-   "language": "TypeScript",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "axoviq-ai/synthadoc",
    "path": null,
-   "stars": 2349,
+   "stars": 2369,
    "description": "Synthadoc: an open-source, self-hosted, self-improving LLM wiki and knowledge compiler. Turns PDFs, Office files, web pages and video into a Markdown wiki that cites exact source lines, flags and fixes contradictions. A RAG alternative with MCP, Obsidian and team sign-in.",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -181,9 +171,19 @@
    "license": "AGPL-3.0"
   },
   {
+   "repo_full_name": "atomicstrata/llm-wiki-compiler",
+   "path": null,
+   "stars": 2362,
+   "description": "The knowledge compiler. Raw sources in, interlinked wiki out. Inspired by Karpathy's LLM Wiki pattern.",
+   "kind": "llm_wiki",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "lucasastorian/llmwiki",
    "path": null,
-   "stars": 1858,
+   "stars": 1859,
    "description": "Open Source Implementation of Karpathy's LLM Wiki. Upload documents, connect your Claude account via MCP, and have it write your wiki ! ",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -193,7 +193,7 @@
   {
    "repo_full_name": "undefined-ui/second-brain-os",
    "path": null,
-   "stars": 1735,
+   "stars": 1736,
    "description": "Guides and resources for AI engineers: an agents course, five handbooks, a hands-on second-brain project and a vetted reading list.",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -203,7 +203,7 @@
   {
    "repo_full_name": "nvk/llm-wiki",
    "path": null,
-   "stars": 1669,
+   "stars": 1672,
    "description": "LLM-compiled knowledge bases for any AI agent. Parallel multi-agent research, thesis-driven investigation, source ingestion, wiki compilation, querying, and artifact generation. ",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -223,7 +223,7 @@
   {
    "repo_full_name": "nduckmink/arkon",
    "path": null,
-   "stars": 1545,
+   "stars": 1544,
    "description": "Arkon: Enterprise AI Knowledge Hub & MCP Server. Self-hosted knowledge base for teams to manage RAG contexts, access policies, and AI skills. Connect Claude and other LLMs via Model Context Protocol (MCP) for automated, secure organizational knowledge integration.",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -253,7 +253,7 @@
   {
    "repo_full_name": "kytmanov/obsidian-llm-wiki-local",
    "path": null,
-   "stars": 864,
+   "stars": 865,
    "description": "Karpathy’s LLM Wiki, 100% local with Ollama. Drop Markdown notes → AI extracts concepts → your Obsidian wiki auto-links and grows. Zero sharing. Your notes stay yours.",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -273,7 +273,7 @@
   {
    "repo_full_name": "swarmclawai/swarmvault",
    "path": null,
-   "stars": 752,
+   "stars": 753,
    "description": "The local-first LLM Wiki: open-source knowledge graph builder, RAG knowledge base, and agent memory store. Built on Andrej Karpathy's pattern. An Obsidian alternative for personal knowledge management, AI second brain, and durable Claude Code / Codex / OpenClaw memory.",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -323,7 +323,7 @@
   {
    "repo_full_name": "wenlan-app/wenlan",
    "path": null,
-   "stars": 471,
+   "stars": 472,
    "description": "One brain for you, your team, and your agents. Like an LLM wiki, it turns notes and memories into pages that cite their sources, and it syncs rules and skills to your agents.",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -353,7 +353,7 @@
   {
    "repo_full_name": "crow-hq/llm-wiki-v2",
    "path": null,
-   "stars": 373,
+   "stars": 372,
    "description": "An LLM wiki for your documents and your agents' memory, as linked Markdown notes you can open and edit. A small classifier decides where each thing is filed and what it merges into; the LLM only writes. Filing takes 63% fewer LLM tokens than letting the LLM decide. Answers cite the notes. MCP server, Python lib, CLI. Any provider or fully local.",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -423,7 +423,7 @@
   {
    "repo_full_name": "n4wmachine/creator-distill",
    "path": null,
-   "stars": 273,
+   "stars": 274,
    "description": "Distill a YouTube creator's channel into a reusable, updatable Markdown knowledge base for AI agents.",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -503,7 +503,7 @@
   {
    "repo_full_name": "MehmetGoekce/llm-wiki",
    "path": null,
-   "stars": 176,
+   "stars": 178,
    "description": "Build Karpathy's LLM Wiki with Claude Code. L1/L2 cache architecture. Logseq + Obsidian support.",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -553,7 +553,7 @@
   {
    "repo_full_name": "vakovalskii/ontoship",
    "path": null,
-   "stars": 159,
+   "stars": 160,
    "description": "md+git knowledge base: FTS5 search (bm25+trigram/fuzzy), HTML+graph, code-ontology linter, Claude Code plugin",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -573,7 +573,7 @@
   {
    "repo_full_name": "bybit-exchange/kaas",
    "path": null,
-   "stars": 154,
+   "stars": 155,
    "description": "Turn scattered notes, docs and transcripts into a queryable Markdown wiki — an LLM knowledge-base compiler with MCP access, no embeddings, self-hosted.",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -623,7 +623,7 @@
   {
    "repo_full_name": "evergreen-it-dev/folio",
    "path": null,
-   "stars": 140,
+   "stars": 141,
    "description": "AI wiki and a shared second brain for people and AI agents: an open-source, self-hosted alternative to Notion and Confluence. An LLM wiki in Git that agents read and write over MCP, with real-time editing, data tables, whiteboards and offline mode. Live demo: https://demo.foliowiki.online",
    "kind": "llm_wiki",
    "security_grade": "safe",
@@ -901,6 +901,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "ddsyasas/llm-wiki",
+   "path": null,
+   "stars": 79,
+   "description": "Open source local-first knowledge base maintained by an LLM agent. Implements Andrej Karpathy's LLM Wiki pattern.",
+   "kind": "llm_wiki",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "moonlarry/awesome-llm-paper-wiki",
    "path": null,
    "stars": 79,
@@ -908,16 +918,6 @@
    "kind": "llm_wiki",
    "security_grade": "safe",
    "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "ddsyasas/llm-wiki",
-   "path": null,
-   "stars": 78,
-   "description": "Open source local-first knowledge base maintained by an LLM agent. Implements Andrej Karpathy's LLM Wiki pattern.",
-   "kind": "llm_wiki",
-   "security_grade": "safe",
-   "language": "TypeScript",
    "license": "MIT"
   },
   {
@@ -1303,7 +1303,7 @@
   {
    "repo_full_name": "infiniflow/ragflow",
    "path": null,
-   "stars": 97443,
+   "stars": 97514,
    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
    "kind": "rag_platform",
    "security_grade": "safe",
@@ -1313,7 +1313,7 @@
   {
    "repo_full_name": "Tencent/WeKnora",
    "path": null,
-   "stars": 40372,
+   "stars": 40666,
    "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
    "kind": "rag_platform",
    "security_grade": "safe",
@@ -1333,7 +1333,7 @@
   {
    "repo_full_name": "1Panel-dev/MaxKB",
    "path": null,
-   "stars": 23811,
+   "stars": 23808,
    "description": "🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。",
    "kind": "rag_platform",
    "security_grade": "safe",
@@ -1353,7 +1353,7 @@
   {
    "repo_full_name": "Zleap-AI/SAG",
    "path": null,
-   "stars": 3178,
+   "stars": 3179,
    "description": "A new SOTA for RAG — an original retrieval architecture and an open-source knowledge base for humans and agents.",
    "kind": "rag_platform",
    "security_grade": "safe",
@@ -1493,7 +1493,7 @@
   {
    "repo_full_name": "GenesysBrainLLD/brain_core",
    "path": null,
-   "stars": 116,
+   "stars": 115,
    "description": "Private memory infrastructure for AI agents and applications. Share knowledge across agents with fine-grained access control, traceable sources, and built-in data masking.",
    "kind": "rag_platform",
    "security_grade": "safe",
@@ -1603,7 +1603,7 @@
   {
    "repo_full_name": "xerj-org/xerj",
    "path": null,
-   "stars": 28088,
+   "stars": 27870,
    "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
    "kind": "mcp",
    "security_grade": "safe",
@@ -1623,7 +1623,7 @@
   {
    "repo_full_name": "zilliztech/memsearch",
    "path": null,
-   "stars": 3137,
+   "stars": 3142,
    "description": "A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex, DSH), backed by Markdown and Milvus.",
    "kind": "mcp",
    "security_grade": "safe",
@@ -1703,7 +1703,7 @@
   {
    "repo_full_name": "BagelHole/DevOps-Security-Agent-Skills",
    "path": null,
-   "stars": 1331,
+   "stars": 1333,
    "description": "Agent-ready DevOps, security, infrastructure, and compliance knowledge base with 80+ skills across Kubernetes, Terraform, AWS/Azure/GCP, AI platform operations, container hardening, SOC2/ISO27001, and incident response—plus ready-to-run scripts, templates, and playbooks for SRE, platform, and security teams.",
    "kind": "mcp",
    "security_grade": "safe",
@@ -1733,7 +1733,7 @@
   {
    "repo_full_name": "StanislavV01/pdfctx",
    "path": null,
-   "stars": 1206,
+   "stars": 1205,
    "description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
    "kind": "mcp",
    "security_grade": "safe",
@@ -1753,7 +1753,7 @@
   {
    "repo_full_name": "0xK3vin/MegaMemory",
    "path": null,
-   "stars": 962,
+   "stars": 963,
    "description": "Persistent project knowledge graph for coding agents. MCP server with semantic search, in-process embeddings, and web explorer.",
    "kind": "mcp",
    "security_grade": "safe",
@@ -1783,7 +1783,7 @@
   {
    "repo_full_name": "1llu50ry/Decompile",
    "path": null,
-   "stars": 679,
+   "stars": 680,
    "description": "MCP (Model Context Protocol) server for game hacking & reverse engineering. A structured knowledge base of 6.000+ skills with full source code archives, specialized agents, and workflow tools - designed to be plugged into Claude, Codex, Cursor, or any MCP-compatible client.",
    "kind": "mcp",
    "security_grade": "safe",
@@ -1793,7 +1793,7 @@
   {
    "repo_full_name": "gogoymh/auto-ontology-mcp",
    "path": null,
-   "stars": 676,
+   "stars": 677,
    "description": "NVIDIA Auto Ontology's semantic layer and a personal knowledge base as an MCP server for Claude, ChatGPT and other MCP clients. No LLM API key needed.",
    "kind": "mcp",
    "security_grade": "safe",
@@ -1843,7 +1843,7 @@
   {
    "repo_full_name": "aa0101181514/tw-legal-rag",
    "path": null,
-   "stars": 408,
+   "stars": 409,
    "description": "Dr.Legal 法律偵探的台灣法律 MCP 伺服器與 CLI：檢索 2,297 萬筆裁判書、現行法條、行政函釋及勞動裁決，支援全文調閱、審級關聯與引用查核。可連接 Claude、ChatGPT、Gemini CLI、Codex 等 AI 工具；免費使用，需登入帳號。Taiwan legal MCP server & CLI: judgments, statutes, agency rulings and verifiable citations.",
    "kind": "mcp",
    "security_grade": "safe",
@@ -1873,7 +1873,7 @@
   {
    "repo_full_name": "lyonzin/knowledge-rag",
    "path": null,
-   "stars": 322,
+   "stars": 324,
    "description": "Local RAG server for Claude Code, Cursor and other MCP clients: hybrid BM25 + vector search with cross-encoder reranking on by default, 13 MCP tools, 33 file types including code, re-indexing on file changes. One Python process with embedded ChromaDB and FastEmbed ONNX: no Docker, database server or API key; offline after the first model download.",
    "kind": "mcp",
    "security_grade": "safe",
@@ -1933,7 +1933,7 @@
   {
    "repo_full_name": "andylow92/file-system-brain-mcp",
    "path": null,
-   "stars": 190,
+   "stars": 189,
    "description": "Self-improving, AI-native markdown vault you hand to an AI agent. GitHub-style file tree + Notion editing, exposed to Claude/Cursor via a built-in MCP server (24 tools): semantic & hybrid search, RAG, cited answers. Learns your voice from your edits; human-approved review queue. Local-first .md.",
    "kind": "mcp",
    "security_grade": "safe",
@@ -1943,7 +1943,7 @@
   {
    "repo_full_name": "jztan/pdf-mcp",
    "path": null,
-   "stars": 188,
+   "stars": 189,
    "description": "Agentic RAG over one PDF or a whole folder, with page-level evidence to check every answer: hybrid search, selective page reads, tables, OCR, charts, and CJK layouts.",
    "kind": "mcp",
    "security_grade": "safe",
@@ -2041,6 +2041,16 @@
    "license": null
   },
   {
+   "repo_full_name": "pillumina/ascend-sleuth",
+   "path": null,
+   "stars": 132,
+   "description": "Ascend Sleuth — 昇腾 NPU 训练与推理故障诊断知识库：按症状命中 case、用先验知识与源码分析定位根因，定位后进待审队列、批量升格回代码库。",
+   "kind": "mcp",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "radimsem/remindb",
    "path": null,
    "stars": 130,
@@ -2055,16 +2065,6 @@
    "path": null,
    "stars": 128,
    "description": "Memory Engine is a local-first MCP server that gives coding agents persistent, evidence-backed project memory. It automatically builds a project knowledge base, retrieves relevant architecture, constraints, incidents, and source context before complex tasks, and retains verified lessons after successful work. ",
-   "kind": "mcp",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "pillumina/ascend-sleuth",
-   "path": null,
-   "stars": 120,
-   "description": "Ascend Sleuth — 昇腾 NPU 训练与推理故障诊断知识库：按症状命中 case、用先验知识与源码分析定位根因，定位后进待审队列、批量升格回代码库。",
    "kind": "mcp",
    "security_grade": "safe",
    "language": "Python",
@@ -2093,7 +2093,7 @@
   {
    "repo_full_name": "AIPMAndy/dna-memory",
    "path": null,
-   "stars": 103,
+   "stars": 102,
    "description": "Claude Code / Codex 共用的长期记忆 MCP：本地 Markdown/Obsidian 存储，跨工具记住你的项目与偏好｜Local-first shared memory MCP for Claude Code & Codex ｜ 微信 AIPMAndy · 官网 https://metaver.vip/",
    "kind": "mcp",
    "security_grade": "safe",
@@ -2133,7 +2133,7 @@
   {
    "repo_full_name": "ccf/agentcairn",
    "path": null,
-   "stars": 84,
+   "stars": 85,
    "description": "Long-term, cross-project memory for AI coding agents. Your own Obsidian vault as the source of truth. Daemonless and without opaque databases, your memory belongs to you.",
    "kind": "mcp",
    "security_grade": "unsafe",
@@ -2143,8 +2143,8 @@
   {
    "repo_full_name": "krouter-memory/KRouter",
    "path": null,
-   "stars": 84,
-   "description": "100%-offline plain-Markdown memory & MCP server for coding agents (Claude Code, Codex, Cursor, Claude Desktop). 0 API keys, 0 write tokens; KRouter-Gate-2B hits 96.0% (1.7% wrong) on heldout3 & 81.57% on LoCoMo.",
+   "stars": 85,
+   "description": "100%-offline permanent memory & shared federated Markdown + Git brain for all your personal AIs (Claude Code, Codex, Cursor, OpenCode, Claude Desktop, MCP; optional Obsidian UI). Passive recall, live decision updates (hides superseded rules), honest 2B refusal, 0 write tokens.",
    "kind": "mcp",
    "security_grade": "safe",
    "language": "Python",
@@ -2263,7 +2263,7 @@
   {
    "repo_full_name": "dongsheng123132/gaokao-mentor-wisdom",
    "path": null,
-   "stars": 69,
+   "stars": 68,
    "description": "Structured JSON knowledge base of Zhang Xuefeng's gaokao advice: 105 quotes across major selection, job prospects, university picks, life philosophy, study tips and application strategy. Installable as an Agent Skill for RAG or fine-tuning. ｜ 张雪峰语录大全·高考志愿填报指南。",
    "kind": "mcp",
    "security_grade": "safe",
@@ -2333,7 +2333,7 @@
   {
    "repo_full_name": "tikoci/rosetta",
    "path": null,
-   "stars": 62,
+   "stars": 63,
    "description": "MCP Server with RouterOS docs + commands + products + changelogs, using SQLite-as-RAG, sourced from MikroTik",
    "kind": "mcp",
    "security_grade": "safe",
@@ -2623,7 +2623,7 @@
   {
    "repo_full_name": "virgiliojr94/book-to-skill",
    "path": null,
-   "stars": 41406,
+   "stars": 41465,
    "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
    "kind": "docs_qa",
    "security_grade": "safe",
@@ -2633,7 +2633,7 @@
   {
    "repo_full_name": "itsdecodingai/second-brain-ai-assistant-course",
    "path": null,
-   "stars": 3167,
+   "stars": 3168,
    "description": "Learn to build your Second Brain AI assistant with LLMs, agents, RAG, fine-tuning, LLMOps and AI systems techniques.",
    "kind": "docs_qa",
    "security_grade": "safe",
@@ -2663,7 +2663,7 @@
   {
    "repo_full_name": "IncarnaMind/IncarnaMind",
    "path": null,
-   "stars": 864,
+   "stars": 863,
    "description": "The artifact layer for any agent: what your AI writes, checked against your files. A free, open-source desktop app for macOS, Windows and Linux. Connect Claude Code or another agent, or use your ChatGPT plan, your own key or a local model. Your files in one Library, sorted and searchable, with your meetings.",
    "kind": "docs_qa",
    "security_grade": "safe",
@@ -2804,7 +2804,7 @@
    "repo_full_name": "Francis1998/scholar-rag-agent",
    "path": null,
    "stars": 150,
-   "description": "Local-first RAG for systematic reviews. Check and translate search strategies, screen papers independently, trace extractions to quotes, assess risk of bias, pool studies in a meta-analysis and export PRISMA 2020 diagrams.",
+   "description": "Local-first RAG for systematic reviews. Check search strategies, screen papers independently, extract quoted data, assess risk of bias, pool studies with funnel-plot and leave-one-out checks, and rate certainty with GRADE. Exports PRISMA 2020 diagrams.",
    "kind": "docs_qa",
    "security_grade": "safe",
    "language": "Python",
@@ -3033,7 +3033,7 @@
   {
    "repo_full_name": "JinghaoZhao/podlocal",
    "path": null,
-   "stars": 10,
+   "stars": 12,
    "description": "Open-source, local-first AI podcast client & knowledge studio (macOS, Windows, Linux, Docker, iOS) — 75× Apple Silicon MLX transcription, bilingual notes, Ask Library RAG & 11 PKM exports.",
    "kind": "docs_qa",
    "security_grade": "safe",
@@ -3063,7 +3063,7 @@
   {
    "repo_full_name": "colbymchenry/codegraph",
    "path": null,
-   "stars": 81554,
+   "stars": 81596,
    "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
    "kind": "graph",
    "security_grade": "safe",
@@ -3073,7 +3073,7 @@
   {
    "repo_full_name": "HKUDS/LightRAG",
    "path": null,
-   "stars": 41401,
+   "stars": 41414,
    "description": "[EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation",
    "kind": "graph",
    "security_grade": "safe",
@@ -3083,7 +3083,7 @@
   {
    "repo_full_name": "topoteretes/cognee",
    "path": null,
-   "stars": 34347,
+   "stars": 34353,
    "description": "Cognee: AI Memory for Agents",
    "kind": "graph",
    "security_grade": "safe",
@@ -3093,7 +3093,7 @@
   {
    "repo_full_name": "OpenSPG/KAG",
    "path": null,
-   "stars": 9250,
+   "stars": 9251,
    "description": "KAG is a logical form-guided reasoning and retrieval framework based on OpenSPG engine and LLMs.  It is used to build logical reasoning and factual Q&A solutions for professional domain knowledge bases. It can effectively overcome the shortcomings of the traditional RAG vector similarity calculation model.",
    "kind": "graph",
    "security_grade": "safe",
@@ -3103,7 +3103,7 @@
   {
    "repo_full_name": "xerrors/Yuxi",
    "path": null,
-   "stars": 7923,
+   "stars": 7924,
    "description": "可私有部署的多租户企业智能体基座：统一 RAG、知识图谱、多智能体、MCP/Skills、沙盒与权限管理。Yuxi = Cloud Agents + Knowledge RAG, Self-hosted knowledge agent platform for RAG, knowledge graphs and multi-agent workflows.",
    "kind": "graph",
    "security_grade": "safe",
@@ -3113,7 +3113,7 @@
   {
    "repo_full_name": "vitali87/code-graph-rag",
    "path": null,
-   "stars": 5493,
+   "stars": 5495,
    "description": "The ultimate RAG for your monorepo. Query, understand, and edit multi-language codebases with the power of AI and knowledge graphs",
    "kind": "graph",
    "security_grade": "safe",
@@ -3123,7 +3123,7 @@
   {
    "repo_full_name": "Ontos-AI/knowhere",
    "path": null,
-   "stars": 4458,
+   "stars": 4469,
    "description": "Knowhere extracts, parses, and outputs structured chunks ready for AI Agents and RAG.",
    "kind": "graph",
    "security_grade": "safe",
@@ -3133,7 +3133,7 @@
   {
    "repo_full_name": "pipeshub-ai/pipeshub-ai",
    "path": null,
-   "stars": 4235,
+   "stars": 4236,
    "description": "The open-source context layer for AI agents and enterprise AI search. Permission-aware search and cited answers across 30+ sources, including Slack, Drive, Jira, GitHub and Microsoft 365, for people and agents through MCP, SDKs and built-in agents. Self-hosted or Cloud.",
    "kind": "graph",
    "security_grade": "safe",
@@ -3153,7 +3153,7 @@
   {
    "repo_full_name": "sdyckjq-lab/llm-wiki-skill",
    "path": null,
-   "stars": 2639,
+   "stars": 2640,
    "description": "基于 Karpathy llm-wiki 方法论的个人知识库构建 Skill，支持多平台！",
    "kind": "graph",
    "security_grade": "safe",
@@ -3163,7 +3163,7 @@
   {
    "repo_full_name": "yuezhiai/jonex",
    "path": null,
-   "stars": 2412,
+   "stars": 2425,
    "description": "All-in-One Multimodal Parsing Engine + Ontology-Powered, LLM Wiki-Driven AI-Ready Knowledge Engine",
    "kind": "graph",
    "security_grade": "safe",
@@ -3173,7 +3173,7 @@
   {
    "repo_full_name": "KrisWuli006/k-graph-saas",
    "path": null,
-   "stars": 1948,
+   "stars": 1950,
    "description": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
    "kind": "graph",
    "security_grade": "safe",
@@ -3183,7 +3183,7 @@
   {
    "repo_full_name": "Sudhendra/pretrain-index",
    "path": null,
-   "stars": 1844,
+   "stars": 1846,
    "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
    "kind": "graph",
    "security_grade": "safe",
@@ -3193,7 +3193,7 @@
   {
    "repo_full_name": "mex-memory/mex",
    "path": null,
-   "stars": 1821,
+   "stars": 1823,
    "description": "Team memory for engineers and their AI agents. Lives in your repo. Shared through Git.",
    "kind": "graph",
    "security_grade": "safe",
@@ -3223,7 +3223,7 @@
   {
    "repo_full_name": "GoogleCloudPlatform/knowledge-compiler",
    "path": null,
-   "stars": 1189,
+   "stars": 1220,
    "description": "Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph.",
    "kind": "graph",
    "security_grade": "safe",
@@ -3253,7 +3253,7 @@
   {
    "repo_full_name": "GD4AI/obsidian-llm-wiki",
    "path": null,
-   "stars": 936,
+   "stars": 938,
    "description": "Karpathy's LLM Wiki implementation plugin for Obsidian - turns notes and PDFs into a linked, LLM-powered knowledge base with entity pages, concept pages, graph-powered Q&A, and local-first privacy.",
    "kind": "graph",
    "security_grade": "safe",
@@ -3283,7 +3283,7 @@
   {
    "repo_full_name": "agentic-box/memora",
    "path": null,
-   "stars": 762,
+   "stars": 763,
    "description": "Give your AI agents persistent, collective memory — with deduplicating absorb, supersession lineage, semantic search, and a graph UI. Speaks MCP.",
    "kind": "graph",
    "security_grade": "safe",
@@ -3513,7 +3513,7 @@
   {
    "repo_full_name": "kangise/ecommerce-ai-skills",
    "path": null,
-   "stars": 157,
+   "stars": 158,
    "description": "Cross-border e-commerce AI knowledge base, read by people and installed by agents: 69 trilingual guides, 878 prompts, a 100-entity / 322-constraint ontology, and 9 skills as a Claude Code plugin or over MCP. Factual claims are dated and CI-verified. CC0.",
    "kind": "graph",
    "security_grade": "safe",
@@ -3633,7 +3633,7 @@
   {
    "repo_full_name": "MarcoPorcellato/matryca-plumber",
    "path": null,
-   "stars": 105,
+   "stars": 106,
    "description": "Local-first AI daemon for Logseq OG: background semantic indexing, link hygiene, and agent-ready CLI/MCP — edits Markdown on disk (no cloud, no Logseq API). Karpathy LLM-Wiki inspired.",
    "kind": "graph",
    "security_grade": "safe",
@@ -3713,7 +3713,7 @@
   {
    "repo_full_name": "gavishap/omnia-vault",
    "path": null,
-   "stars": 84,
+   "stars": 85,
    "description": "Omnia Vault - the all-in-one project brain: an Obsidian LLM wiki, Graphify code graphs, a living plan that triages new videos against itself, and a Claude Code ⇄ Codex relay. Everything your project knows, in one clonable vault.",
    "kind": "graph",
    "security_grade": "safe",
@@ -3741,6 +3741,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "HiAi-gg/docsmint",
+   "path": null,
+   "stars": 74,
+   "description": "Self-hosted knowledge base and wiki that your AI agents can read and edit. Rich editor, hybrid search + GraphRAG, built-in MCP server, REST, SDK and CLI. Docker or Cloud.",
+   "kind": "graph",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "Apache-2.0"
+  },
+  {
    "repo_full_name": "ThreatRecall/zettelforge",
    "path": null,
    "stars": 74,
@@ -3749,16 +3759,6 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "HiAi-gg/docsmint",
-   "path": null,
-   "stars": 73,
-   "description": "Self-hosted knowledge base and wiki that your AI agents can read and edit. Rich editor, hybrid search + GraphRAG, built-in MCP server, REST, SDK and CLI. Docker or Cloud.",
-   "kind": "graph",
-   "security_grade": "safe",
-   "language": "TypeScript",
-   "license": "Apache-2.0"
   },
   {
    "repo_full_name": "Loukie7/Datacapsule",
@@ -3943,7 +3943,7 @@
   {
    "repo_full_name": "Marker-Inc-Korea/AutoRAG",
    "path": null,
-   "stars": 6426,
+   "stars": 6459,
    "description": "Local RAG that overfits to your files, emails & chats via on-device small-model fine-tuning (LTR + Query-LoRA). Search PDFs, Office/HWP, audio, Slack, Discord & coding sessions — no Docker.",
    "kind": "personal",
    "security_grade": "safe",
@@ -3953,7 +3953,7 @@
   {
    "repo_full_name": "tianma-if/edgeever",
    "path": null,
-   "stars": 4788,
+   "stars": 4798,
    "description": "AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
    "kind": "personal",
    "security_grade": "safe",
@@ -3963,7 +3963,7 @@
   {
    "repo_full_name": "rahilp/second-brain-cloudflare",
    "path": null,
-   "stars": 1168,
+   "stars": 1187,
    "description": "One memory layer, every AI tool. Store anything once — recall it in Claude, ChatGPT, Cursor, or any MCP client. Self-hosted on Cloudflare's free tier.",
    "kind": "personal",
    "security_grade": "safe",
